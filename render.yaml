@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: sthirchitro-reader
+    runtime: node
+    plan: free
+    branch: main
+    autoDeployTrigger: commit
+    buildCommand: npm install
+    startCommand: node server.mjs
+    envVars:
+      - key: READER_PAYMENT_TICKET
+        sync: false
+      - key: APPS_SCRIPT_URL
+        sync: false
+      - key: ADMIN_SECRET
+        sync: false
+      - key: PAYMENT_BACKEND
+        value: apps-script
+      - key: FREE_PREVIEW_POEMS
+        value: "5"
+      - key: PRICE_BDT
+        value: "150"
+      - key: NODE_VERSION
+        value: "20"

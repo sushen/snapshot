@@ -1,52 +1,66 @@
-স্থিরচিত্র — Snapshot
-কবিতা: সুশেন বিশ্বাস / Sushen Biswas
+স্থিরচিত্র
+কবিতা: সুশেন বিশ্বাস
 =====================================
 
-খোলার নিয়ম / How to open
-------------------------
-Double-click index.html. It opens directly in Chrome or Edge from the file
-system (file://). No server and no internet connection are needed.
-The single-file copy sthirchitro_preview.html (next to the zip) also opens by
-double-click and already contains all poems and fonts.
+খোলার নিয়ম
+-----------
+index.html-এ দুবার ক্লিক করুন। Chrome বা Edge-এ সরাসরি খোলে।
+ছবির পাতায় paintings/ ফোল্ডারের ছবি দেখাতে চাইলে open_book.bat চালিয়ে
+http://localhost:8000 থেকে বইটি খুলুন (কিছু ব্রাউজারে ফাইল থেকে সরাসরি খুললে
+ফোল্ডারের ছবি লোড নাও হতে পারে)।
 
-বইয়ের গঠন / Book layout
------------------------
-প্রচ্ছদ -> শিরোনাম পাতা + সূচিপত্র -> each poem on a two-page spread:
-  left page  = চিত্র (painting frame) for that poem
-  right page = the poem, with its original line breaks, number and date
+বইয়ের গঠন
+----------
+প্রচ্ছদ -> শিরোনাম পাতা + সূচিপত্র -> প্রতিটি কবিতা দুই পাতার জোড়ায়:
+  বাঁ পাতা  = চিত্র — ছবি না থাকলে শুধু চিত্রের নাম (যেমন: চিত্র ১ — জলতীর্থের আগুন চাপা গায়),
+              paintings/ ফোল্ডারে 001.jpg / .jpeg / .png / .webp থাকলে সেই ছবি ও নিচে নাম
+  ডান পাতা = শুধু কবিতা; নিচের এক লাইনে বাঁ দিকে "কবিতা ১ · ৩ নভেম্বর" এবং মাঝে পাতার নম্বর
 -> সমাপ্ত
-On narrow screens (phones) the painting appears above the poem.
+বইয়ের কোথাও ইংরেজি লেখা নেই; তারিখ ও নম্বর বাংলায়।
 
-নিয়ন্ত্রণ / Controls
---------------------
-পরের / আগের buttons, side arrows, Left/Right arrow keys, PageUp/PageDown,
-Home (cover), End (last page), swipe on touch screens.
-"কবিতা" box at the bottom: type a poem number (Bengali or English digits) and press Enter.
-সূচিপত্র (T): drawer listing every poem, with search by title, line or number.
-অ− / অ+ : text size.   Theme button: cream / sepia / night.
-প্রিন্ট: prints or saves as PDF, A5, one book page per sheet
-(cover, title page, contents, then painting + poem for each poem, then the end page).
+নিয়ন্ত্রণ
+--------
+পরের / আগের বোতাম, পাশের তীর, বাঁ/ডান তীর-কি, PageUp/PageDown,
+Home (প্রচ্ছদ), End (শেষ পাতা), টাচ স্ক্রিনে সোয়াইপ।
+নিচের "কবিতা" ঘরে কবিতার নম্বর (বাংলা বা ইংরেজি অঙ্কে) লিখে Enter চাপুন।
+সূচিপত্র: সব কবিতার তালিকা, শিরোনাম, লাইন বা নম্বর দিয়ে খোঁজা যায়।
+অ− / অ+ : লেখার আকার।   রঙের বোতাম: ক্রিম / সেপিয়া / রাত।
+মুদ্রণ: মুদ্রণ বা পিডিএফ, A5, প্রতি শিটে বইয়ের এক পাতা।
 
-ফোল্ডার / Files
----------------
-index.html      the book
-poems-data.js   all poems as data (loaded by index.html)
-poems/          the individual poem files, 001_....md ... 149_....md
-paintings/      put 001.jpg ... 149.jpg here (see paintings/README.txt)
-fonts/          embedded Bengali fonts (Noto Serif Bengali, Noto Sans Bengali)
-rebuild.py      regenerates poems-data.js from poems/*.md
-build.py        runs rebuild.py and regenerates index.html
+ফোল্ডার
+--------
+index.html      বই
+poems-data.js   সব কবিতার তথ্য (index.html লোড করে)
+poems/          আলাদা কবিতার ফাইল, 001_....md ... 173_....md
+paintings/      এখানে 001.jpg ... 173.jpg রাখুন (paintings/README.txt দেখুন)
+fonts/          বাংলা ফন্ট (Noto Serif Bengali, Noto Sans Bengali)
+rebuild.py      poems/*.md ও paintings/ থেকে poems-data.js নতুন করে তৈরি করে
+build.py        rebuild.py চালায় এবং src/template.html থেকে index.html তৈরি করে
 
-নতুন কবিতা যোগ করা / Adding poems
----------------------------------
-1. Put new files in poems/ named with the next number, e.g. 150_শিরোনাম.md
-   Format:
+নতুন কবিতা যোগ করা
+-------------------
+1. poems/ ফোল্ডারে পরের নম্বর দিয়ে ফাইল রাখুন, যেমন 174_শিরোনাম.md
+   গঠন:
        # শিরোনাম
 
-       *November 3*
+       *৩ নভেম্বর*
 
        প্রথম লাইন
        দ্বিতীয় লাইন
        -- সু
-2. Run:  python rebuild.py     (or: python build.py)
-3. Refresh index.html.
+2. চালান:  python rebuild.py     (অথবা: python build.py)
+3. index.html রিফ্রেশ করুন।
+
+বিকাশ পেমেন্ট (v5)
+------------------
+server.mjs  বই ও পেমেন্ট সার্ভার (Node 20.12+, কোনো প্যাকেজ লাগে না)।
+open_book.bat  Node থাকলে server.mjs চালায়; না থাকলে আগের মতো python http.server।
+               নিজের কম্পিউটারে সব ১৭৩টি কবিতা খোলা থাকে (লেখকের প্রিভিউ)।
+Render-এ (RENDER=true) পেমেন্ট-দেয়াল চালু হয়: প্রথম ৫টি কবিতা বিনামূল্যে,
+বাকি কবিতা খণ্ড ধরে খোলে — প্রতি খণ্ড ৳১৫০, বিকাশ ০১৭২৫৫৮৮৩৬০।
+পাঠক নাম, মোবাইল ও এলাকা দেন, বিকাশে টাকা পাঠিয়ে TrxID জমা দেন;
+লেখক যাচাই করে অনুমোদন দিলে খণ্ডটি নিজে থেকেই খোলে।
+স্থানীয়ভাবে পেমেন্ট-দেয়াল পরীক্ষা:  PAYWALL=1 node server.mjs  তারপর /admin
+(ADMIN_SECRET দিলে; ব্যবহারকারীর নাম admin)।
+payment/bkash-qr.jpg  বিকাশ QR।   payment/Preview.gs  Google Apps Script যাচাই (আনন্দকানন থেকে)।
+render.yaml, .env.example  Render সেটআপের জন্য।

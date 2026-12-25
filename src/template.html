@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>স্থিরচিত্র • Snapshot — সুশেন বিশ্বাস</title>
+<title>স্থিরচিত্র — সুশেন বিশ্বাস (সু)</title>
 <style>
-/* ---------- fonts (Noto Serif / Sans Bengali, embedded or local) ---------- */
+/* ---------- fonts (BenSen Handwriting for the poems + Galada display, bundled locally; Noto as fallback) ---------- */
 /*FONTS*/
 
 /* ---------- palette: Ananda Kanan forest + gold, Book of Privacy sepia ---------- */
@@ -18,7 +18,9 @@
   --arch:#f6f0e1; --mat:#fbf8f0; --frame:#b08d57;
   --cover-1:#1d4a42; --cover-2:#0c2828;
   --shadow:#1d332622;
-  --serif:"Noto Serif Bengali","Shonar Bangla","Nirmala UI","Vrinda",Georgia,serif;
+  --serif:"BenSen Handwriting","Noto Serif Bengali","Shonar Bangla","Nirmala UI","Vrinda",Georgia,serif;
+  --display:"Galada","BenSen Handwriting","Noto Serif Bengali",serif;
+  --poem:"BenSen Handwriting","Noto Serif Bengali","Nirmala UI",serif;
   --sans:"Noto Sans Bengali","Nirmala UI","Vrinda","Segoe UI",sans-serif;
   --latin:Georgia,"Times New Roman",serif;
   --scale:1;
@@ -44,7 +46,6 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px so
 header{flex:none;display:flex;align-items:center;gap:10px;background:var(--forest-deep);color:#fffae8;padding:8px 18px;border-bottom:1px solid #ffffff1f;z-index:30}
 .brand{display:flex;align-items:center;gap:10px;font:600 22px var(--serif);padding:2px 4px;color:#fffae8}
 .brand svg{width:30px;color:var(--gold)}
-.brand small{font:italic 14px var(--latin);color:var(--gold);letter-spacing:.08em;margin-left:2px}
 .spacer{flex:1}
 .tools{display:flex;align-items:center;gap:2px}
 .tools button{color:#d3ded5;font-size:15px;border-radius:4px;min-height:36px}
@@ -105,10 +106,11 @@ html[data-theme=night] .page.right:after{background:linear-gradient(90deg,#00000
 .corner.bl{bottom:-1px;left:-1px;border-width:0 0 2px 2px}.corner.br{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
 .cover .lotus{width:64px;color:var(--gold);margin-bottom:10px}
 .eyebrow{font:13px var(--latin);letter-spacing:.36em;color:var(--gold);text-transform:uppercase}
-.cover h1{font:500 clamp(64px,9vw,104px)/1.25 var(--serif);margin:14px 0 0;color:#fff6dd;text-shadow:0 2px 18px #0005}
+.cover h1{font:400 clamp(64px,9vw,104px)/1.45 var(--display);margin:14px 0 0;color:#fff6dd;text-shadow:0 2px 18px #0005}
 .cover .en{font:italic 26px var(--latin);color:#dae4d6;margin-top:2px;letter-spacing:.04em}
 .orn{color:var(--gold);display:flex;align-items:center;justify-content:center;gap:12px;margin:22px 0;font-size:12px}
 .orn:before,.orn:after{content:"";width:64px;height:1px;background:#dcb77788}
+.cover-rule{width:148px;height:1px;background:var(--gold);opacity:.8;margin:22px 0}
 .cover .author{font:500 26px var(--serif);color:#fff6dd}
 .cover .author-en{font:italic 15px var(--latin);color:#d3dfcf;letter-spacing:.12em;margin-top:2px}
 .cover .open-hint{position:absolute;bottom:44px;left:0;right:0;text-align:center;font-size:14px;color:var(--gold);letter-spacing:.04em}
@@ -118,9 +120,10 @@ html[data-theme=night] .page.right:after{background:linear-gradient(90deg,#00000
 .inner{position:absolute;inset:0;padding:56px 54px 48px;display:flex;flex-direction:column}
 .inner.center{align-items:center;justify-content:center;text-align:center}
 .title-page .kicker{font:13px var(--latin);letter-spacing:.34em;color:var(--gold-ink)}
-.title-page h1{font:500 76px/1.25 var(--serif);margin:10px 0 0}
+.title-page h1{font:400 76px/1.45 var(--display);margin:10px 0 0}
 .title-page .en{font:italic 24px var(--latin);color:var(--muted)}
-.title-page .author{font:500 24px var(--serif);margin-top:6px}
+.title-rule{width:140px;height:1px;background:var(--gold-deep);opacity:.72;margin:22px 0}
+.title-page .author{font:500 26px var(--serif);margin-top:0}
 .title-page .lotus{width:54px;color:var(--gold-deep);margin-bottom:18px}
 .title-page .small{margin-top:40px;color:var(--muted);font-size:14px}
 .contents h2{font:500 34px/1.3 var(--serif);margin:0 0 4px;text-align:center}
@@ -131,63 +134,59 @@ html[data-theme=night] .page.right:after{background:linear-gradient(90deg,#00000
 .contents li button:hover{color:var(--gold-ink)}
 .contents li .no{flex:none;min-width:26px;color:var(--muted);font:12px var(--latin);text-align:right}
 .contents li .t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.contents li.vol-head{grid-column:1/-1;border-bottom:0;margin:8px 0 2px}
+.contents li.vol-head:first-child{margin-top:0}
+.contents li.vol-head button{justify-content:flex-start;gap:8px;padding:2px 2px 3px;border-bottom:1px solid var(--gold-deep);font:400 16px/1.5 var(--serif);color:var(--gold-ink)}
+.contents li.vol-head .vc{margin-left:auto;color:var(--muted);font-size:12.5px}
+#tocList li.vol-head{margin-top:6px}
+#tocList li.vol-head button{padding:10px 20px 6px;border-left:0;border-bottom:1px solid var(--rule);font:400 17px/1.5 var(--serif);color:var(--gold-ink);display:flex;justify-content:space-between;width:100%}
+#tocList li.vol-head .vc{color:var(--muted);font-size:12.5px}
 .end-page .lotus{width:60px;color:var(--gold-deep)}
 .end-page h2{font:500 44px var(--serif);margin:14px 0 4px}
 .end-page p{color:var(--muted);margin:4px 0}
 
-/* ---------- painting page ---------- */
-.plate{position:absolute;inset:0;background:
-  radial-gradient(ellipse at 50% 40%,#ffffff40,transparent 70%),
-  var(--arch);display:flex;flex-direction:column;align-items:center;padding:44px 46px 30px}
-html[data-theme=night] .plate{background:radial-gradient(ellipse at 50% 40%,#ffffff08,transparent 70%),var(--arch)}
-.plate .plate-no{font:12px var(--latin);letter-spacing:.34em;color:var(--muted);text-transform:uppercase;margin-bottom:14px}
-.frame-outer{position:relative;flex:1;width:100%;min-height:0;display:flex;align-items:center;justify-content:center;padding:16px;background:linear-gradient(145deg,#d9c49a,#b08d57 40%,#8d6c3c 60%,#cdb588);box-shadow:0 1px 0 #fff8 inset,0 10px 26px #3a2a1633,0 2px 4px #0002}
-html[data-theme=night] .frame-outer{background:linear-gradient(145deg,#b89a62,#8d7040 45%,#6e562e 65%,#a88a52)}
-.frame-outer:before{content:"";position:absolute;inset:5px;border:1px solid #fff4d680;pointer-events:none}
-.mat{position:relative;width:100%;height:100%;background:var(--mat);padding:22px;box-shadow:0 0 0 1px #0002,inset 0 2px 6px #0003;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.mat:after{content:"";position:absolute;inset:22px;border:1px solid #0000001a;box-shadow:inset 0 1px 3px #0002;pointer-events:none}
-.mat img{display:block;max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 1px 4px #0003}
-.placeholder{width:100%;height:100%;border:1px dashed #b08d5788;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted);gap:10px;padding:16px;background:repeating-linear-gradient(0deg,transparent 0 27px,#b08d5709 27px 28px)}
-.placeholder svg{width:70px;color:#b08d57;opacity:.8}
-.placeholder .ph-title{font:500 20px var(--serif);color:var(--ink);opacity:.8}
-.placeholder .ph-hint{font-size:13px;line-height:1.5;max-width:240px}
-.placeholder .ph-file{font:12px var(--latin);letter-spacing:.06em;color:var(--gold-ink)}
-.caption{flex:none;text-align:center;margin-top:18px;width:100%}
-.caption .bn{font:500 18px/1.45 var(--serif);color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.caption .bn.long{font-size:14px;line-height:1.45;-webkit-line-clamp:4}
-.caption .en{font:italic 13px var(--latin);color:var(--muted);letter-spacing:.08em;margin-top:2px}
-.caption .rule{width:46px;height:1px;background:var(--gold-deep);opacity:.6;margin:8px auto 0}
-.plate .folio{margin-top:10px}
+/* ---------- volume title page (খণ্ড শিরোনাম পাতা) ---------- */
+.vol-blank{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.vol-blank .lotus{width:34px;color:var(--gold-deep);opacity:.28}
+.vol-title{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 54px}
+.vol-title .vol-no{font:400 30px/1.5 var(--serif);color:var(--gold-ink);letter-spacing:.06em}
+.vol-title .orn{margin:18px 0}
+.vol-title h2{font:400 64px/1.5 var(--display);margin:0;color:var(--ink)}
+.vol-title .vol-count{margin-top:26px;font:400 17px/1.6 var(--serif);color:var(--muted)}
+.vol-title .folio{position:absolute;bottom:22px;left:0;right:0}
+body.mobile .vol-blank{display:none}
+body.mobile .page:has(.vol-blank){display:none}
+body.mobile .vol-title{position:relative;inset:auto;min-height:60vh;padding:40px 22px}
+body.mobile .vol-title h2{font-size:48px}
 
-/* ---------- poem page ---------- */
-.poem-page{position:absolute;inset:0;display:flex;flex-direction:column;padding:46px 56px 30px 62px;background:linear-gradient(90deg,#0000000a,transparent 30px),var(--paper)}
-.poem-head{flex:none;text-align:center}
-.poem-no{font:13px var(--latin);letter-spacing:.32em;color:var(--gold-ink)}
-.poem-no .bn-no{font:500 15px var(--serif);letter-spacing:.1em;margin-left:8px}
-.poem-title{font:500 calc(30px*var(--scale))/1.4 var(--serif);margin:8px 0 2px;color:var(--ink)}
-.poem-date{font-size:14px;color:var(--muted)}
-.poem-title.long{font-size:calc(21px*var(--scale));line-height:1.5}
-.poem-title.xlong{font-size:calc(17px*var(--scale));line-height:1.5;text-align:left}
-.poem-page.dense .poem-orn{margin-top:6px}
-.poem-page.dense .poem-title{margin-top:4px}
-.poem-date .en{font:italic 13px var(--latin);margin-left:6px;opacity:.8}
-.poem-orn{color:var(--gold-deep);display:flex;align-items:center;justify-content:center;gap:10px;margin:10px 0 0;font-size:10px;opacity:.85}
-.poem-orn:before,.poem-orn:after{content:"";width:44px;height:1px;background:currentColor;opacity:.5}
-.poem-body{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:14px 0 6px;overflow:hidden}
-.poem-text{font:calc(20px*var(--scale))/1.85 var(--serif);text-align:center;max-width:100%;--fit:1;--lh:1.85}
-.poem-text .ln{line-height:var(--lh)}
-.poem-text .ln{white-space:pre-wrap;overflow-wrap:anywhere;font-size:calc(1em*var(--fit));min-height:0}
+/* ---------- painting page: upper/middle area open (or holding the real painting); the painting name sits low, near the bottom ---------- */
+.plate{position:absolute;inset:0;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:44px 52px 22px;text-align:center}
+.plate .art{flex:1 1 auto;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+.plate .art img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+.plate-name{flex:none;display:flex;align-items:center;justify-content:center;min-height:24px;margin-top:14px;padding-top:8px;font:400 17px/1.6 var(--serif);color:var(--muted);max-width:100%}
+.plate-name.long{font-size:14.5px;line-height:1.7}
+.plate.has-art .plate-name{font-size:16px}
+.plate.has-art .plate-name.long{font-size:14px}
+
+/* ---------- poem page: the poem text fills the page; one small meta line shares the bottom line with the page number ---------- */
+.poem-page{position:absolute;inset:0;display:flex;flex-direction:column;padding:44px 54px 22px 60px;background:linear-gradient(90deg,#0000000a,transparent 30px),var(--paper)}
+.poem-body{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:2px 6px 2px 0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--muted) 38%,transparent) transparent}
+.poem-body::-webkit-scrollbar{width:5px}
+.poem-body::-webkit-scrollbar-track{background:transparent}
+.poem-body::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--muted) 38%,transparent);border-radius:4px}
+.poem-body::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb,var(--muted) 60%,transparent)}
+.poem-body.scrolls{padding-right:2px}
+/* one uniform size + line-height for every poem; .poem-text margins auto-centre short poems and let long ones start at the top */
+.poem-text{flex:none;margin:auto 0;width:100%;font:400 calc(20px*var(--scale))/1.85 var(--poem);text-align:center;max-width:100%}
+.poem-text .ln{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.85}
 .poem-text .ln.blank{height:.85em}
-.poem-text .ln.sig{margin-top:.55em;font-style:italic;color:var(--muted);text-align:right;padding-right:8%;font-size:calc(.92em*var(--fit))}
-.poem-text .ln.tag{color:var(--muted);font-size:calc(.9em*var(--fit))}
+.poem-text .ln.sig{margin-top:.55em;font-style:italic;color:var(--muted);text-align:right;padding-right:8%;font-size:.92em}
+.poem-text .ln.tag{color:var(--muted);font-size:.9em}
 .poem-text.prose{text-align:left}
-.poem-text.cols{display:flex;gap:26px;width:100%;text-align:left;align-items:flex-start}
-.poem-text.cols .col{flex:1 1 0;min-width:0}
-.poem-text.cols .col+.col{border-left:1px solid var(--rule);padding-left:26px;margin-left:-13px}
-.poem-text.cols .col:first-child{padding-right:13px}
-.poem-text.cols .ln.sig{padding-right:0}
-.folio{flex:none;text-align:center;color:var(--muted);font:14px var(--serif);letter-spacing:.25em;padding-top:6px}
-.poem-page .folio{letter-spacing:.3em}
+.poem-foot{flex:none;display:flex;align-items:baseline;justify-content:space-between;gap:16px;min-height:24px;padding-top:8px}
+.poem-meta{font:12.5px/1.6 var(--sans);color:var(--muted);opacity:.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.poem-foot .folio{flex:none;letter-spacing:.14em;text-align:right}
+.folio{color:var(--muted);font:14px/1.6 var(--serif);letter-spacing:.25em;text-align:center}
 
 /* ---------- bottom bar ---------- */
 footer{flex:none;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--forest);color:#fff6dd;padding:8px 16px;font-size:15px;z-index:30}
@@ -223,8 +222,8 @@ footer .pos{min-width:190px;text-align:center;color:#e7e0c8;font-size:14px}
 .drawer-foot button{font-size:13px;color:var(--muted);border:1px solid var(--rule);border-radius:4px}
 
 /* ---------- mobile single-page mode ---------- */
-body.mobile{overflow:auto}
-body.mobile #stage{display:block;padding:14px 10px 20px;perspective:none}
+body.mobile{overflow:auto;height:auto;min-height:100%}
+body.mobile #stage{display:block;padding:14px 10px 112px;perspective:none}
 body.mobile .book{width:100%;height:auto;display:flex;flex-direction:column;gap:16px}
 body.mobile .book:before,body.mobile .book:after{display:none}
 body.mobile .page{width:100%;height:auto;border-radius:6px!important;box-shadow:0 8px 24px var(--shadow)!important}
@@ -236,10 +235,15 @@ body.mobile .nav-side{display:none}
 body.mobile .plate,body.mobile .poem-page,body.mobile .inner,body.mobile .cover{position:relative;inset:auto}
 body.mobile .cover{min-height:78vh;border-radius:6px}
 body.mobile .cover .frame{inset:18px}
-body.mobile .plate{padding:26px 22px 22px}
-body.mobile .frame-outer{flex:none;height:min(118vw,560px)}
-body.mobile .poem-page{padding:30px 22px 22px;min-height:60vh}
+body.mobile .plate{padding:30px 22px 22px;min-height:34vh}
+body.mobile .plate:not(.has-art){min-height:46vh}
+body.mobile .plate-name{margin-top:22px}
+body.mobile .plate.has-art{min-height:0}
+body.mobile .plate .art{flex:none}
+body.mobile .plate .art img{max-height:120vw}
+body.mobile .poem-page{padding:30px 22px 18px;min-height:60vh}
 body.mobile .poem-body{overflow:visible}
+body.mobile .poem-text{margin:0}
 body.mobile .inner{padding:34px 20px;min-height:70vh}
 body.mobile .contents ol{columns:1;overflow:visible}
 body.mobile .title-page h1{font-size:58px}
@@ -247,7 +251,7 @@ body.mobile header{padding:6px 10px;flex-wrap:wrap}
 body.mobile .brand{font-size:19px}
 body.mobile .brand small{display:none}
 body.mobile .tools .lbl{display:none}
-body.mobile footer{position:sticky;bottom:0;flex-wrap:wrap;padding:6px 8px;gap:4px}
+body.mobile footer{position:fixed;left:0;right:0;bottom:0;flex-wrap:wrap;padding:6px 8px;gap:4px}
 body.mobile footer .pos{min-width:120px}
 
 /* ---------- print / PDF ---------- */
@@ -255,11 +259,16 @@ body.mobile footer .pos{min-width:120px}
   #printRoot .cover{position:absolute!important;inset:0!important;min-height:0!important;border-radius:0}
   #printRoot .plate,#printRoot .poem-page,#printRoot .inner{position:absolute!important;inset:0!important}
   #printRoot .page{display:block!important}
-  #printRoot .contents ol{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-auto-flow:row!important;overflow:visible!important;column-gap:12px}
-  #printRoot .contents li button{font-size:8.6px;line-height:1.3;padding:1px 1px;gap:4px}
-  #printRoot .contents li .no{min-width:16px;font-size:7.5px}
+  #printRoot .contents ol{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-flow:row!important;overflow:hidden!important;column-gap:9px}
+  #printRoot .contents li button{font-size:6.8px;line-height:1.18;padding:0.3px 1px;gap:3px}
+  #printRoot .contents li .no{min-width:13px;font-size:6.4px}
   #printRoot .contents h2{font-size:26px}
-  #printRoot .poem-body{overflow:hidden}
+  #printRoot .contents li.vol-head button{font-size:10px;padding:1px}
+  #printRoot .contents li.vol-head{margin:2px 0 0}
+  #printRoot .contents li.vol-head .vc{font-size:8px}
+  #printRoot .poem-body{overflow:visible;padding-right:0}
+  #printRoot .poem-body.tall{justify-content:flex-start}
+  #printRoot .poem-body.tall .poem-text{margin:0}
 }
 #printRoot{display:none}
 #printRoot.measure{display:block;position:absolute;left:-20000px;top:0;width:148mm}
@@ -269,28 +278,82 @@ body.mobile footer .pos{min-width:120px}
   body>*:not(#printRoot){display:none!important}
   #printRoot{display:block}
   #printRoot .page{width:148mm;height:209.5mm;box-shadow:none!important;border-radius:0!important;break-after:page;page-break-after:always;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  /* long poems: same uniform size, page grows and flows onto the next sheet instead of clipping */
+  #printRoot .page.tall-poem{height:auto!important;min-height:209.5mm;overflow:visible}
+  #printRoot .page.tall-poem .poem-page{position:relative!important;inset:auto!important;min-height:209.5mm}
   #printRoot .page.left:after,#printRoot .page.right:after{display:none}
-  #printRoot .placeholder .ph-hint,#printRoot .placeholder .ph-file{display:none}
-  #printRoot .poem-page{padding:16mm 16mm 10mm 18mm}
-  #printRoot .plate{padding:14mm 14mm 9mm}
+  #printRoot .poem-page{padding:14mm 15mm 8mm 17mm}
+  #printRoot .plate{padding:14mm 14mm 10mm}
   #printRoot .inner{padding:18mm 16mm}
+  #printRoot .contents{padding:10mm 11mm 8mm}
   #printRoot .contents ol{overflow:visible;columns:2}
   #printRoot .cover .open-hint{display:none}
 }
+
+/* ---------- বিকাশ পেমেন্ট (আনন্দকাননের পেমেন্ট-প্রবাহ, স্থিরচিত্রের রঙে) ---------- */
+.pay-page{position:absolute;inset:0;display:flex;flex-direction:column;padding:30px 40px 22px 46px;background:linear-gradient(90deg,#0000000a,transparent 30px),var(--paper)}
+.pay-scroll{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;scrollbar-width:thin}
+.pay-card{margin:auto 0;text-align:center}
+.pay-lock{width:46px;height:46px;margin:0 auto 6px;color:var(--gold-ink)}
+.pay-kicker{font:14px/1.6 var(--sans);color:var(--muted);letter-spacing:.04em}
+.pay-card h2{font:400 30px/1.5 var(--display);margin:2px 0 0;color:var(--ink)}
+.pay-card .orn{color:var(--gold-deep);margin:2px 0 6px}
+.pay-note{font:14.5px/1.7 var(--sans);color:var(--muted);margin:0 0 12px}
+#receipt{--accent:#ad185a;text-align:left;background:var(--paper-2);color:var(--ink);border:1px solid var(--rule);border-radius:16px;overflow:hidden;box-shadow:0 10px 28px var(--shadow);font:15px/1.65 var(--sans)}
+#receipt .rhead{background:linear-gradient(115deg,var(--cover-2),var(--cover-1));color:#fffbed;padding:12px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+#receipt .rhead span{color:var(--gold);font-size:13.5px}
+#receipt .rhead b{font:400 20px/1.5 var(--display);font-weight:400}
+#receipt .inner{padding:14px 18px 16px}
+#receipt .price{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+#receipt .price b{font:600 24px/1.4 var(--serif)}
+#receipt .pay{color:var(--accent);font:700 19px var(--sans)}
+html[data-theme=night] #receipt .pay{color:#f08ab5}
+#receipt p{margin:8px 0 10px;font-size:14px;color:var(--muted)}
+#receipt label{display:block;font-weight:600;text-align:left}
+#receipt input{display:block;width:100%;height:44px;border:1px solid var(--rule);background:var(--mat);color:var(--ink);font:17px var(--sans);letter-spacing:.04em;border-radius:9px;padding:0 12px;margin:6px 0;box-sizing:border-box;direction:ltr;text-align:left}
+#receipt input:focus{outline:3px solid color-mix(in srgb,var(--gold-deep) 40%,transparent);border-color:var(--gold-deep)}
+#receipt .primary{width:100%;background:var(--forest);color:#fff6dd;font-weight:600;border-radius:9px;min-height:46px;margin-top:10px;padding:8px;border:1px solid var(--gold-deep)}
+#receipt .primary:hover:not(:disabled){background:var(--forest-mid);color:var(--gold)}
+#receipt button:disabled{opacity:.7;cursor:wait}
+#receipt output{display:block;color:var(--ink);font-size:14px;text-align:left}
+#receipt output:not(:empty){padding:8px 0 0}
+#receipt .hint{font-size:13px;color:var(--muted)}
+#receipt .qr{position:relative;overflow:hidden;width:min(100%,168px);aspect-ratio:1;margin:0 auto 8px;background:#fff;border-radius:8px}
+#receipt .qr img{position:absolute;width:168.82353%;max-width:none;height:auto;left:-34.41176%;top:-66.61765%}
+#receipt [hidden]{display:none!important}
+#receipt .notice:not(:empty){padding:10px 12px;border:1px dashed var(--gold-deep);border-radius:9px;margin-top:8px}
+.pay-safe{font-size:13px;color:var(--muted);margin-top:8px}
+dialog.pay-dialog{width:min(430px,94vw);max-height:92dvh;padding:0;border:0;border-radius:18px;background:var(--paper);color:var(--ink);box-shadow:0 24px 80px #04282155;text-align:left;font:15px/1.65 var(--sans)}
+dialog.pay-dialog::backdrop{background:#062d28aa;backdrop-filter:blur(4px)}
+dialog.pay-dialog header{background:linear-gradient(115deg,var(--cover-2),var(--cover-1));color:#fffaf1;padding:18px 56px 18px 22px;position:relative}
+dialog.pay-dialog header small{color:var(--gold);display:block}
+dialog.pay-dialog h2{color:inherit;margin:4px 0 0;font:400 26px/1.5 var(--display)}
+dialog.pay-dialog .close{position:absolute;right:10px;top:10px;width:44px;height:44px;background:none;border:0;color:white;font-size:26px;display:flex;align-items:center;justify-content:center}
+dialog.pay-dialog .profile{padding:18px 22px 22px;display:grid;gap:12px}
+dialog.pay-dialog label{display:block;font-weight:600}
+dialog.pay-dialog input{display:block;width:100%;height:44px;font:16px var(--sans);margin:5px 0 0;background:var(--mat);border:1px solid var(--rule);border-radius:9px;color:var(--ink);padding:0 12px;box-sizing:border-box}
+dialog.pay-dialog small{font-size:13px;color:var(--muted);line-height:1.5}
+dialog.pay-dialog .primary{width:100%;background:var(--forest);color:#fff6dd;font-weight:600;border-radius:9px;min-height:46px;border:1px solid var(--gold-deep)}
+dialog.pay-dialog output{display:block;color:#a02540;font-size:14px}
+dialog.pay-dialog output:empty{display:none}
+.plate.locked .art{display:flex;align-items:center;justify-content:center}
+.plate.locked .art svg{width:54px;color:var(--gold-ink);opacity:.55}
+body.mobile .pay-page{position:relative;inset:auto;padding:26px 18px 18px;min-height:60vh}
+@media print{#receipt,dialog.pay-dialog{display:none!important}}
 </style>
 </head>
 <body>
 <header>
-  <button class="brand" id="brandBtn" title="প্রচ্ছদ"><svg viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 31Q6 18 20 3Q34 18 20 31ZM20 31Q4 31 2 12Q18 14 20 31Q36 31 38 12Q22 14 20 31Z"/></svg>স্থিরচিত্র <small>Snapshot</small></button>
+  <button class="brand" id="brandBtn" title="সূচিপত্র"><svg viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 31Q6 18 20 3Q34 18 20 31ZM20 31Q4 31 2 12Q18 14 20 31Q36 31 38 12Q22 14 20 31Z"/></svg>স্থিরচিত্র</button>
   <div class="spacer"></div>
   <div class="tools">
-    <button id="tocBtn" title="সূচিপত্র (T)">☰ <span class="lbl">সূচিপত্র</span></button>
+    <button id="tocBtn" title="সূচিপত্র">☰ <span class="lbl">সূচিপত্র</span></button>
     <span class="sep"></span>
     <button id="fontDown" title="লেখা ছোট করুন">অ−</button>
     <button id="fontUp" title="লেখা বড় করুন">অ+</button>
     <span class="sep"></span>
     <button id="themeBtn" title="রঙ বদলান: ক্রিম / সেপিয়া / রাত"><span class="theme-dots"><i style="background:#faf7ef"></i><i style="background:#f5ecd9"></i><i style="background:#132a27"></i></span></button>
-    <button id="printBtn" title="প্রিন্ট / PDF">⎙ <span class="lbl">প্রিন্ট</span></button>
+    <button id="printBtn" title="মুদ্রণ বা পিডিএফ">⎙ <span class="lbl">মুদ্রণ</span></button>
   </div>
 </header>
 
@@ -301,7 +364,7 @@ body.mobile footer .pos{min-width:120px}
 </main>
 
 <footer>
-  <button id="coverBtn" title="প্রচ্ছদ">⌂ <span>প্রচ্ছদ</span></button>
+  <button id="coverBtn" title="সূচিপত্র">⌂ <span>সূচিপত্র</span></button>
   <button id="prevBtn">‹ আগের</button>
   <div class="pos" id="posLabel"></div>
   <button id="nextBtn">পরের ›</button>
@@ -313,27 +376,44 @@ body.mobile footer .pos{min-width:120px}
 <aside id="drawer" aria-label="সূচিপত্র">
   <div class="drawer-head">
     <div class="row"><h2>সূচিপত্র</h2><button class="close" id="drawerClose" aria-label="বন্ধ করুন">✕</button></div>
-    <input id="tocSearch" type="search" placeholder="খুঁজুন — শিরোনাম বা নম্বর (যেমন ১২ বা 12)" autocomplete="off">
+    <input id="tocSearch" type="search" placeholder="খুঁজুন — শিরোনাম বা নম্বর" autocomplete="off">
     <div class="hint" id="tocCount"></div>
   </div>
   <ol id="tocList"></ol>
-  <div class="drawer-foot">
-    <button id="clearPaintings">পরীক্ষার ছবি মুছুন</button>
-    <span>ছবির পাতায় ক্লিক করে ছবি বেছে নিতে পারেন</span>
-  </div>
 </aside>
 
-<input type="file" id="paintInput" accept="image/*" hidden>
 <div id="printRoot"></div>
 
+<!--PAY-->
 <!--DATA-->
 <script>
 (function(){
 "use strict";
 var POEMS = window.STHIRCHITRO_POEMS || [];
+var PAY = window.STHIRCHITRO_PAY || { paywall: false };
+var LOCK_ICON = '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="10" y="21" width="28" height="20" rx="3"/><path d="M16 21v-6a8 8 0 0 1 16 0v6"/><circle cx="24" cy="31" r="2.5"/></svg>';
 var N = POEMS.length;
-// positions: 0 = cover, 1 = title page + contents, 2..N+1 = poem spreads, N+2 = end
-var LAST = N + 2;
+// spreads: 0 = cover, 1 = title page + contents, then for each খণ্ড a volume-title spread
+// followed by its poem spreads (painting left, poem right), then the end spread.
+var VOLUMES = [
+  { v: 1, no: "প্রথম খণ্ড", name: "স্থিরচিত্র" },
+  { v: 2, no: "দ্বিতীয় খণ্ড", name: "কাঠগোলাপ" },
+  { v: 3, no: "তৃতীয় খণ্ড", name: "আফ্রোদিতি" },
+  { v: 4, no: "চতুর্থ খণ্ড", name: "মোসাদ্দেকের রানী" }
+];
+var SPREADS = [{ type: "front" }];
+var POEM_POS = {}, VOL_POS = {};
+VOLUMES.forEach(function(vol){
+  var list = POEMS.filter(function(pm){ return (pm.volume || 1) === vol.v; });
+  if (!list.length) return;
+  VOL_POS[vol.v] = SPREADS.length;
+  SPREADS.push({ type: "volume", vol: vol, count: list.length });
+  list.forEach(function(pm){ POEM_POS[pm.n] = SPREADS.length; SPREADS.push({ type: "poem", pm: pm }); });
+});
+SPREADS.push({ type: "end" });
+var LAST = SPREADS.length - 1;
+function folioLeft(pos){ return 2 * pos - 1; }
+function folioRight(pos){ return 2 * pos + 2; }
 var BND = "০১২৩৪৫৬৭৮৯";
 function bn(n){ return String(n).replace(/\d/g, function(d){ return BND[+d]; }); }
 function toAsciiDigits(s){ return String(s).replace(/[০-৯]/g, function(d){ return String(BND.indexOf(d)); }); }
@@ -350,84 +430,36 @@ var book = document.getElementById("book");
 function lsGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
 function lsSet(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
 
-/* ---------- paintings: folder files + click-to-preview (IndexedDB) ---------- */
-var userPaintings = {};   // id -> dataURL
+/* ---------- paintings: real image files in paintings/ (NNN.jpg / .jpeg / .png / .webp) ---------- */
+var foundPaintings = {};  // id -> src that loaded
 var folderMiss = {};      // id -> true if no file found in paintings/
 var EXTS = ["jpg","jpeg","png","webp","JPG","JPEG","PNG","WEBP"];
-var idb = null;
-function openDB(cb){
-  try {
-    var req = indexedDB.open("sthirchitro", 1);
-    req.onupgradeneeded = function(){ req.result.createObjectStore("paintings"); };
-    req.onsuccess = function(){ idb = req.result; cb && cb(); };
-    req.onerror = function(){ cb && cb(); };
-  } catch(e){ cb && cb(); }
-}
-function dbAll(cb){
-  if(!idb) return cb();
-  try {
-    var out = {}, tx = idb.transaction("paintings","readonly"), st = tx.objectStore("paintings");
-    var cur = st.openCursor();
-    cur.onsuccess = function(){ var c = cur.result; if(c){ out[c.key] = c.value; c.continue(); } else { userPaintings = out; cb(); } };
-    cur.onerror = function(){ cb(); };
-  } catch(e){ cb(); }
-}
-function dbPut(id, val){ try { if(idb) idb.transaction("paintings","readwrite").objectStore("paintings").put(val, id); } catch(e){} }
-function dbClear(){ try { if(idb) idb.transaction("paintings","readwrite").objectStore("paintings").clear(); } catch(e){} }
 
-function tryFolder(id, i, ok, fail){
-  if (i >= EXTS.length) return fail();
+function tryFolder(id, list, i, ok, fail){
+  if (i >= list.length) return fail();
   var img = new Image();
-  img.onload = function(){ ok("paintings/" + id + "." + EXTS[i]); };
-  img.onerror = function(){ tryFolder(id, i + 1, ok, fail); };
-  img.src = "paintings/" + id + "." + EXTS[i];
+  img.onload = function(){ ok(list[i]); };
+  img.onerror = function(){ tryFolder(id, list, i + 1, ok, fail); };
+  img.src = list[i];
 }
-
-function fillPlate(plateEl, poem){
-  var mat = plateEl.querySelector(".mat");
-  var id = poem.id;
+function candidates(pm){
+  var list = [];
+  if (pm.painting) list.push(pm.painting);
+  EXTS.forEach(function(e){ var src = "paintings/" + pm.id + "." + e; if (list.indexOf(src) < 0) list.push(src); });
+  return list;
+}
+function fillPlate(plateEl, pm){
+  var art = plateEl.querySelector(".art");
   function showImg(src){
-    mat.innerHTML = '<img alt="চিত্র ' + esc(bn(poem.n)) + ' — ' + esc(poem.title) + '">';
-    mat.querySelector("img").src = src;
+    foundPaintings[pm.id] = src;
+    plateEl.classList.add("has-art");
+    art.innerHTML = '<img alt="চিত্র ' + esc(bn(pm.n)) + ' — ' + esc(pm.title) + '">';
+    art.querySelector("img").src = src;
   }
-  function showPlaceholder(){
-    mat.innerHTML = '<div class="placeholder">' + FRAME_ICON +
-      '<div class="ph-title">চিত্রের স্থান</div>' +
-      '<div class="ph-file">paintings/' + id + '.jpg</div>' +
-      '<div class="ph-hint">এই পাতায় ক্লিক করে একটি ছবি বেছে নিন (পরীক্ষার জন্য), অথবা paintings ফোল্ডারে ' + id + '.jpg / .png / .webp রাখুন।</div></div>';
-  }
-  if (userPaintings[id]) { showImg(userPaintings[id]); return; }
-  if (folderMiss[id]) { showPlaceholder(); return; }
-  showPlaceholder();
-  tryFolder(id, 0, function(src){ if (!userPaintings[id] && mat.isConnected) showImg(src); }, function(){ folderMiss[id] = true; });
+  if (foundPaintings[pm.id]) { showImg(foundPaintings[pm.id]); return; }
+  if (folderMiss[pm.id]) return;
+  tryFolder(pm.id, candidates(pm), 0, function(src){ foundPaintings[pm.id] = src; if (art.isConnected) showImg(src); }, function(){ folderMiss[pm.id] = true; });
 }
-
-var pendingPick = null;
-var paintInput = document.getElementById("paintInput");
-document.addEventListener("click", function(e){
-  var mat = e.target.closest && e.target.closest(".mat");
-  if (!mat || mat.closest("#printRoot")) return;
-  pendingPick = mat.getAttribute("data-id");
-  paintInput.value = "";
-  paintInput.click();
-});
-paintInput.addEventListener("change", function(){
-  var f = paintInput.files && paintInput.files[0];
-  if (!f || !pendingPick) return;
-  var id = pendingPick;
-  var rd = new FileReader();
-  rd.onload = function(){
-    userPaintings[id] = rd.result;
-    dbPut(id, rd.result);
-    document.querySelectorAll('.mat[data-id="' + id + '"]').forEach(function(m){
-      m.innerHTML = '<img alt="">'; m.querySelector("img").src = rd.result;
-    });
-  };
-  rd.readAsDataURL(f);
-});
-document.getElementById("clearPaintings").addEventListener("click", function(){
-  userPaintings = {}; dbClear(); render(0);
-});
 
 /* ---------- page builders (return elements) ---------- */
 function pageEl(side, cls){ var d = document.createElement("div"); d.className = "page " + side + (cls ? " " + cls : ""); return d; }
@@ -437,41 +469,56 @@ function coverPage(){
   p.innerHTML = '<div class="cover" id="coverFace" title="বই খুলুন">' +
     '<div class="spine-shade"></div>' +
     '<div class="frame"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>' +
-    '<div class="lotus">' + LOTUS + '</div>' +
-    '<div class="eyebrow">কবিতা ও চিত্র · Poems &amp; Paintings</div>' +
-    '<h1>স্থিরচিত্র</h1><div class="en">Snapshot</div>' +
-    '<div class="orn">◆</div>' +
-    '<div class="author">সুশেন বিশ্বাস</div><div class="author-en">Sushen Biswas</div>' +
-    '<div class="count">' + bn(N) + 'টি কবিতা · ' + bn(N) + 'টি চিত্র</div>' +
-    '</div><div class="open-hint">বই খুলতে ক্লিক করুন · পরের ›</div></div>';
+    '<h1>স্থিরচিত্র</h1>' +
+    '<div class="cover-rule"></div>' +
+    '<div class="author">সুশেন বিশ্বাস (সু)</div>' +
+    '</div></div>';
   p.querySelector(".cover").addEventListener("click", function(){ go(1); });
   return p;
 }
 function titlePage(){
   var p = pageEl("left");
-  p.innerHTML = '<div class="inner center title-page"><div class="lotus">' + LOTUS + '</div>' +
-    '<div class="kicker">POEMS &amp; PAINTINGS</div><h1>স্থিরচিত্র</h1><div class="en">Snapshot</div>' +
-    '<div class="orn">◆</div><div class="author">সুশেন বিশ্বাস</div><div class="en">Sushen Biswas</div>' +
-    '<div class="small">প্রতিটি কবিতার মুখোমুখি একটি চিত্র</div></div>';
+  p.innerHTML = '<div class="inner center title-page">' +
+    '<h1>স্থিরচিত্র</h1>' +
+    '<div class="title-rule"></div>' +
+    '<div class="author">সুশেন বিশ্বাস (সু)</div></div>';
   return p;
 }
 function contentsPage(){
   var p = pageEl("right");
-  var items = POEMS.map(function(pm){
-    return '<li><button data-goto="' + (pm.n + 1) + '"><span class="no">' + bn(pm.n) + '</span><span class="t">' + esc(pm.title) + '</span></button></li>';
-  }).join("");
-  p.innerHTML = '<div class="inner contents"><h2>সূচিপত্র</h2><div class="sub">Contents · ' + bn(N) + 'টি কবিতা</div><ol>' + items + '</ol></div>';
+  var items = "";
+  VOLUMES.forEach(function(vol){
+    if (VOL_POS[vol.v] === undefined) return;
+    var list = POEMS.filter(function(pm){ return (pm.volume || 1) === vol.v; });
+    items += '<li class="vol-head"><button data-vol="' + vol.v + '"><span>' + vol.no + ' · ' + vol.name + '</span><span class="vc">' + bn(list.length) + 'টি কবিতা</span></button></li>';
+    items += list.map(function(pm){
+      return '<li><button data-goto="' + POEM_POS[pm.n] + '"><span class="no">' + bn(pm.n) + '</span><span class="t">' + esc(pm.title) + '</span></button></li>';
+    }).join("");
+  });
+  p.innerHTML = '<div class="inner contents"><h2>সূচিপত্র</h2><div class="sub">' + bn(N) + 'টি কবিতা · ' + bn(VOLUMES.length) + 'টি খণ্ড</div><ol>' + items + '</ol></div>';
+  return p;
+}
+function volumeBlank(){
+  var p = pageEl("left");
+  p.innerHTML = '<div class="vol-blank"><div class="lotus">' + LOTUS + '</div></div>';
+  return p;
+}
+function volumeTitlePage(sp, pos){
+  var p = pageEl("right");
+  p.innerHTML = '<div class="vol-title"><div class="vol-no">' + sp.vol.no + '</div><div class="orn">◆</div>' +
+    '<h2>' + sp.vol.name + '</h2><div class="vol-count">' + bn(sp.count) + 'টি কবিতা</div>' +
+    '<div class="folio">' + bn(folioRight(pos)) + '</div></div>';
   return p;
 }
 function endLeft(){
   var p = pageEl("left");
-  p.innerHTML = '<div class="plate"><div class="plate-no">Finis</div><div class="frame-outer"><div class="mat" style="cursor:default"><div class="placeholder" style="border-style:solid"><div style="width:64px;color:#b08d57">' + LOTUS + '</div></div></div></div><div class="caption"><div class="bn">স্থিরচিত্র</div><div class="en">Snapshot</div><div class="rule"></div></div></div>';
+  p.innerHTML = '<div class="inner center end-page"><div class="lotus">' + LOTUS + '</div></div>';
   return p;
 }
 function endRight(){
   var p = pageEl("right");
   p.innerHTML = '<div class="inner center end-page"><div class="lotus">' + LOTUS + '</div><h2>সমাপ্ত</h2>' +
-    '<div class="orn">◆</div><p>সুশেন বিশ্বাস</p><p style="font:italic 14px Georgia,serif">Sushen Biswas</p>' +
+    '<div class="orn">◆</div><p>সুশেন বিশ্বাস</p>' +
     '<p style="margin-top:24px">' + bn(N) + 'টি কবিতা</p></div>';
   return p;
 }
@@ -479,19 +526,19 @@ function endRight(){
 function isSig(line){ return /^\s*[-–—]*\s*(সু|সন্ন্যাসী সু)\s*$/.test(line) || /^\s*[-–—]{1,3}\s*\S/.test(line); }
 function paintingPage(pm){
   var p = pageEl("left");
-  p.innerHTML = '<div class="plate"><div class="plate-no">Painting ' + pad3(pm.n) + '</div>' +
-    '<div class="frame-outer"><div class="mat" data-id="' + pm.id + '" title="ছবি বেছে নিতে ক্লিক করুন"></div></div>' +
-    '<div class="caption"><div class="bn' + (pm.title.length > 60 ? ' long' : '') + '">চিত্র ' + bn(pm.n) + ' — ' + esc(pm.title) + '</div>' +
-    '<div class="en">Painting ' + pad3(pm.n) + '</div><div class="rule"></div></div>' +
-    '<div class="folio">' + bn(pm.n * 2) + '</div></div>';
-  fillPlate(p.querySelector(".plate"), pm);
+  var known = foundPaintings[pm.id] || pm.painting;
+  var show = known && !folderMiss[pm.id];
+  p.innerHTML = '<div class="plate' + (show ? ' has-art' : '') + '">' +
+    '<div class="art" data-id="' + pm.id + '">' + (show ? '<img alt="চিত্র ' + esc(bn(pm.n)) + ' — ' + esc(pm.title) + '" src="' + esc(known) + '">' : '') + '</div>' +
+    '<div class="plate-name' + (pm.title.length > 60 ? ' long' : '') + '">চিত্র ' + bn(pm.n) + ' — ' + esc(pm.title) + '</div>' +
+    '</div>';
+  if (!show) fillPlate(p.querySelector(".plate"), pm);
   return p;
 }
-function poemPage(pm){
+function poemPage(pm, pos){
   var p = pageEl("right");
   var lines = pm.lines || [];
   var longest = lines.reduce(function(m,l){ return Math.max(m, l.length); }, 0);
-  var cols = lines.length > 24;
   function lineHtml(l){
     if (!l.trim()) return '<div class="ln blank"></div>';
     var cls = "ln";
@@ -500,60 +547,41 @@ function poemPage(pm){
     return '<div class="' + cls + '">' + esc(l) + '</div>';
   }
   var html = lines.map(lineHtml).join("");
-  if (cols){
-    // split into two halves at a blank line near the middle when possible
-    var best = Math.ceil(lines.length / 2), bestScore = 1e9;
-    for (var k = Math.floor(lines.length * 0.35); k <= Math.ceil(lines.length * 0.65); k++){
-      var score = Math.abs(k - lines.length / 2) - ((k > 0 && !lines[k - 1].trim()) ? 3 : 0) - ((k < lines.length && !lines[k].trim()) ? 2 : 0);
-      if (score < bestScore){ bestScore = score; best = k; }
-    }
-    var a = lines.slice(0, best), b = lines.slice(best);
-    while (a.length && !a[a.length - 1].trim()) a.pop();
-    while (b.length && !b[0].trim()) b.shift();
-    html = '<div class="col">' + a.map(lineHtml).join("") + '</div><div class="col">' + b.map(lineHtml).join("") + '</div>';
-  }
-  var _unused = [].map(function(l){
-    if (!l.trim()) return '<div class="ln blank"></div>';
-    var cls = "ln";
-    if (isSig(l)) cls += " sig";
-    else if (/^\s*#/.test(l)) cls += " tag";
-    return '<div class="' + cls + '">' + esc(l) + '</div>';
-  }).join("");
-  var date = pm.dateBn ? '<div class="poem-date">' + esc(pm.dateBn) + '<span class="en">' + esc(pm.date) + '</span></div>' : "";
-  p.innerHTML = '<div class="poem-page' + (lines.length > 22 ? ' dense' : '') + '">' +
-    '<div class="poem-head"><div class="poem-no">POEM ' + pad3(pm.n) + '<span class="bn-no">কবিতা ' + bn(pm.n) + '</span></div>' +
-    '<h2 class="poem-title' + (pm.title.length > 160 ? ' xlong' : pm.title.length > 60 ? ' long' : '') + '">' + esc(pm.title) + '</h2>' + date +
-    '<div class="poem-orn">◆</div></div>' +
-    '<div class="poem-body"><div class="poem-text' + (longest > 60 ? " prose" : "") + (cols ? " cols" : "") + '">' + html + '</div></div>' +
-    '<div class="folio">' + bn(pm.n * 2 + 1) + '</div></div>';
+  var meta = 'কবিতা ' + bn(pm.n) + (pm.dateBn ? ' · ' + esc(pm.dateBn) : '');
+  p.innerHTML = '<div class="poem-page">' +
+    '<div class="poem-body"><div class="poem-text' + (longest > 60 ? " prose" : "") + '">' + html + '</div></div>' +
+    '<div class="poem-foot"><span class="poem-meta">' + meta + '</span><span class="folio">' + bn(pos === undefined ? pm.n * 2 + 1 : folioRight(pos)) + '</span></div></div>';
   return p;
 }
 
 /* pages for a position: returns [left, right] or [cover] */
 function pagesFor(pos){
-  if (pos <= 0) return [coverPage()];
-  if (pos === 1) return [titlePage(), contentsPage()];
-  if (pos >= LAST) return [endLeft(), endRight()];
-  var pm = POEMS[pos - 2];
-  return [paintingPage(pm), poemPage(pm)];
+  if (pos <= 0) return [titlePage(), contentsPage()];
+  var sp = SPREADS[pos];
+  if (!sp || sp.type === "end") return [endLeft(), endRight()];
+  if (sp.type === "volume") return [volumeBlank(), volumeTitlePage(sp, pos)];
+  if (poemLocked(sp.pm)) return [lockedPaintingPage(sp.pm), lockedPoemPage(sp.pm, pos)];
+  return [paintingPage(sp.pm), poemPage(sp.pm, pos)];
 }
 
-/* shrink poem text until it fits the page (desktop / print) */
-function fitPoems(root){
+/* uniform typography: never resize poems. Only flag bodies that scroll (screen) or overflow (print). */
+function markScroll(root){
+  root.querySelectorAll(".poem-body").forEach(function(body){
+    var t = body.querySelector(".poem-text");
+    if (!t || body.clientHeight === 0) return;
+    var over = t.offsetHeight > body.clientHeight + 1;
+    body.classList.toggle("scrolls", over);
+    body.scrollTop = 0;
+  });
+}
+function markPrintTall(root){
   root.querySelectorAll(".poem-body").forEach(function(body){
     var t = body.querySelector(".poem-text");
     if (!t) return;
-    var page = body.closest(".poem-page");
-    t.style.setProperty("--fit", 1);
-    t.style.setProperty("--lh", 1.85);
-    if (page){ page.style.paddingTop = ""; page.style.paddingBottom = ""; }
-    if (body.clientHeight === 0) return;
-    function over(){ return t.scrollHeight > body.clientHeight + 1 || t.scrollWidth > body.clientWidth + 1; }
-    var fit = 1, lh = 1.85, guard = 0;
-    while (over() && lh > 1.45 && guard < 20){ lh -= 0.08; guard++; t.style.setProperty("--lh", lh.toFixed(2)); }
-    while (over() && fit > 0.3 && guard < 120){ fit -= 0.02; guard++; t.style.setProperty("--fit", fit.toFixed(3)); }
-    if (over() && page){ page.style.paddingTop = "26px"; page.style.paddingBottom = "18px"; }
-    while (over() && fit > 0.26 && guard < 160){ fit -= 0.02; guard++; t.style.setProperty("--fit", fit.toFixed(3)); }
+    var over = t.scrollHeight > body.clientHeight + 1;
+    body.classList.toggle("tall", over);
+    var pg = body.closest(".page");
+    if (pg) pg.classList.toggle("tall-poem", over);
   });
 }
 
@@ -561,19 +589,20 @@ function fitPoems(root){
 function render(dir){
   var pos = state.pos;
   book.innerHTML = "";
-  book.classList.toggle("closed", pos === 0 && !state.mobile);
+  book.classList.remove("closed");
   pagesFor(pos).forEach(function(pg){ book.appendChild(pg); });
   if (state.mobile) book.querySelectorAll(".poem-body").forEach(function(b){ b.style.height = ""; });
-  fitPoems(book);
+  markScroll(book);
   updateChrome();
   if (state.mobile) window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
 }
 function label(){
   var pos = state.pos;
-  if (pos === 0) return "প্রচ্ছদ";
-  if (pos === 1) return "শিরোনাম ও সূচিপত্র";
+  if (pos === 0) return "শিরোনাম ও সূচিপত্র";
   if (pos >= LAST) return "সমাপ্ত";
-  return "কবিতা " + bn(pos - 1) + " / " + bn(N);
+  var sp = SPREADS[pos];
+  if (sp.type === "volume") return sp.vol.no + " · " + sp.vol.name;
+  return "কবিতা " + bn(sp.pm.n) + " / " + bn(N);
 }
 function updateChrome(){
   document.getElementById("posLabel").textContent = label();
@@ -581,9 +610,11 @@ function updateChrome(){
   ["prevBtn","prevSide"].forEach(function(id){ document.getElementById(id).disabled = atStart; });
   ["nextBtn","nextSide"].forEach(function(id){ document.getElementById(id).disabled = atEnd; });
   document.getElementById("progressBar").style.width = (state.pos / LAST * 100) + "%";
-  var cur = state.pos - 1;
-  document.querySelectorAll("#tocList button").forEach(function(b){ b.classList.toggle("active", +b.dataset.n === cur); });
-  try { history.replaceState(null, "", "#" + (state.pos === 0 ? "cover" : state.pos === 1 ? "contents" : state.pos >= LAST ? "end" : "poem-" + (state.pos - 1))); } catch(e){}
+  var sp = SPREADS[state.pos] || {};
+  var cur = sp.type === "poem" ? sp.pm.n : -1;
+  document.querySelectorAll("#tocList button[data-n]").forEach(function(b){ b.classList.toggle("active", +b.dataset.n === cur); });
+  var hash = state.pos === 0 ? "cover" : state.pos === 1 ? "contents" : state.pos >= LAST ? "end" : sp.type === "volume" ? "volume-" + sp.vol.v : "poem-" + sp.pm.n;
+  try { history.replaceState(null, "", "#" + hash); } catch(e){}
   lsSet("sthir-pos", state.pos);
 }
 
@@ -641,7 +672,7 @@ function go(pos, force){
   if (from === 0 && dir > 0){ flip.style.left = "0"; }
   if (pos === 0 && dir < 0){ flip.style.left = "0"; }
   book.appendChild(flip);
-  fitPoems(book);
+  markScroll(book);
   state.pos = pos;
   updateChrome();
   var done = false;
@@ -658,17 +689,27 @@ function buildToc(filter){
   var list = document.getElementById("tocList");
   var q = (filter || "").trim().toLowerCase();
   var qa = toAsciiDigits(q);
-  var items = POEMS.filter(function(pm){
-    if (!q) return true;
-    if (/^\d+$/.test(qa)) return String(pm.n).indexOf(qa) === 0 || pm.id.indexOf(qa) === 0;
-    return pm.title.toLowerCase().indexOf(q) !== -1 || (pm.lines || []).some(function(l){ return l.toLowerCase().indexOf(q) !== -1; });
+  var total = 0, html = "";
+  VOLUMES.forEach(function(vol){
+    if (VOL_POS[vol.v] === undefined) return;
+    var all = POEMS.filter(function(pm){ return (pm.volume || 1) === vol.v; });
+    var items = all.filter(function(pm){
+      if (!q) return true;
+      if (/^\d+$/.test(qa)) return String(pm.n).indexOf(qa) === 0 || pm.id.indexOf(qa) === 0;
+      return pm.title.toLowerCase().indexOf(q) !== -1 || (pm.lines || []).some(function(l){ return l.toLowerCase().indexOf(q) !== -1; });
+    });
+    if (!items.length) return;
+    total += items.length;
+    html += '<li class="vol-head"><button data-vol="' + vol.v + '"><span>' + vol.no + ' · ' + vol.name + '</span><span class="vc">' + bn(all.length) + 'টি কবিতা</span></button></li>';
+    html += items.map(function(pm){
+      return '<li><button data-n="' + pm.n + '"><span class="no">' + bn(pm.n) + '</span><span class="t">' + esc(pm.title) + '</span><span class="d">' + esc(pm.dateBn || "") + '</span></button></li>';
+    }).join("");
   });
-  list.innerHTML = items.length ? items.map(function(pm){
-    return '<li><button data-n="' + pm.n + '"><span class="no">' + bn(pm.n) + '</span><span class="t">' + esc(pm.title) + '</span><span class="d">' + esc(pm.dateBn || "") + '</span></button></li>';
-  }).join("") : '<li class="none">কিছু পাওয়া যায়নি</li>';
-  document.getElementById("tocCount").textContent = bn(items.length) + "টি কবিতা";
-  var cur = state.pos - 1;
-  list.querySelectorAll("button").forEach(function(b){ b.classList.toggle("active", +b.dataset.n === cur); });
+  list.innerHTML = total ? html : '<li class="none">কিছু পাওয়া যায়নি</li>';
+  document.getElementById("tocCount").textContent = bn(total) + "টি কবিতা";
+  var sp = SPREADS[state.pos] || {};
+  var cur = sp.type === "poem" ? sp.pm.n : -1;
+  list.querySelectorAll("button[data-n]").forEach(function(b){ b.classList.toggle("active", +b.dataset.n === cur); });
 }
 function openDrawer(){ buildToc(document.getElementById("tocSearch").value); drawer.classList.add("open"); scrim.classList.add("open"); setTimeout(function(){ document.getElementById("tocSearch").focus(); }, 250); }
 function closeDrawer(){ drawer.classList.remove("open"); scrim.classList.remove("open"); }
@@ -680,14 +721,18 @@ document.getElementById("tocSearch").addEventListener("keydown", function(e){
   if (e.key === "Enter"){ var b = document.querySelector("#tocList button"); if (b) b.click(); }
 });
 document.getElementById("tocList").addEventListener("click", function(e){
+  var vb = e.target.closest("button[data-vol]");
+  if (vb){ closeDrawer(); go(VOL_POS[+vb.dataset.vol]); return; }
   var b = e.target.closest("button[data-n]"); if (!b) return;
   closeDrawer(); jumpTo(+b.dataset.n);
 });
 book.addEventListener("click", function(e){
+  var vb = e.target.closest("button[data-vol]");
+  if (vb){ go(VOL_POS[+vb.dataset.vol]); return; }
   var b = e.target.closest("button[data-goto]"); if (!b) return;
-  jumpTo(+b.dataset.goto - 1);
+  go(+b.dataset.goto);
 });
-function jumpTo(n){ if (n >= 1 && n <= N) go(n + 1); }
+function jumpTo(n){ if (n >= 1 && n <= N && POEM_POS[n] !== undefined) go(POEM_POS[n]); }
 
 /* ---------- buttons ---------- */
 document.getElementById("nextBtn").addEventListener("click", next);
@@ -730,7 +775,7 @@ document.addEventListener("keydown", function(e){
 
 /* ---------- font size ---------- */
 var scale = parseFloat(lsGet("sthir-scale")) || 1;
-function applyScale(){ scale = Math.max(0.7, Math.min(1.6, scale)); document.documentElement.style.setProperty("--scale", scale); lsSet("sthir-scale", scale); fitPoems(document); }
+function applyScale(){ scale = Math.max(0.7, Math.min(1.6, scale)); document.documentElement.style.setProperty("--scale", scale); lsSet("sthir-scale", scale); markScroll(document); }
 document.getElementById("fontUp").addEventListener("click", function(){ scale += 0.1; applyScale(); });
 document.getElementById("fontDown").addEventListener("click", function(){ scale -= 0.1; applyScale(); });
 
@@ -764,14 +809,13 @@ function buildPrint(){
   root.innerHTML = "";
   var savedMobile = state.mobile;
   state.mobile = false;
-  var c = coverPage(); c.classList.remove("right"); root.appendChild(c);
-  root.appendChild(titlePage()); root.appendChild(contentsPage());
-  POEMS.forEach(function(pm){ root.appendChild(paintingPage(pm)); root.appendChild(poemPage(pm)); });
-  root.appendChild(endLeft()); root.appendChild(endRight());
+  for (var i = 0; i < SPREADS.length; i++){
+    pagesFor(i).forEach(function(pg){ root.appendChild(pg); });
+  }
   state.mobile = savedMobile;
   root.querySelectorAll(".page").forEach(function(p){ p.style.width = "148mm"; p.style.height = "209.5mm"; });
   root.classList.add("measure");
-  fitPoems(root);
+  markPrintTall(root);
   root.classList.remove("measure");
 }
 document.getElementById("printBtn").addEventListener("click", function(){ buildPrint(); setTimeout(function(){ window.print(); }, 400); });
@@ -781,7 +825,9 @@ window.addEventListener("beforeprint", function(){ if (!document.getElementById(
 function startPos(){
   var h = decodeURIComponent(location.hash || "");
   var m = h.match(/poem-(\d+)/);
-  if (m) return Math.min(N, +m[1]) + 1;
+  if (m){ var pn = Math.min(N, +m[1]); return POEM_POS[pn] !== undefined ? POEM_POS[pn] : 1; }
+  var vm = h.match(/volume-(\d)/);
+  if (vm && VOL_POS[+vm[1]] !== undefined) return VOL_POS[+vm[1]];
   if (/contents/.test(h)) return 1;
   if (/end/.test(h)) return LAST;
   if (/cover/.test(h)) return 0;
@@ -791,9 +837,197 @@ function startPos(){
 applyTheme(); applyScale();
 state.pos = startPos();
 buildToc(""); layout();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ fitPoems(document); });
-  // saved preview paintings load afterwards (never block the first render)
-  openDB(function(){ dbAll(function(){ if (Object.keys(userPaintings).length) render(0); }); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ markScroll(document); });
+
+/* ---------- বিকাশ পেমেন্ট: খণ্ড ধরে খোলা (আনন্দকাননের প্রবাহ) ---------- */
+var payTimers = {};
+function payOn(){ return PAY.paywall === true && location.protocol !== "file:"; }
+function poemLocked(pm){ return payOn() && pm && pm.locked === true; }
+function volInfo(v){ return VOLUMES.filter(function(x){ return x.v === v; })[0] || { v: v, no: "খণ্ড", name: "" }; }
+function money(poisha){ return "৳" + bn((poisha / 100).toLocaleString("en-US")); }
+
+function lockedPaintingPage(pm){
+  var p = pageEl("left");
+  p.innerHTML = '<div class="plate locked"><div class="art">' + LOCK_ICON + '</div>' +
+    '<div class="plate-name' + (pm.title.length > 60 ? ' long' : '') + '">চিত্র ' + bn(pm.n) + ' — ' + esc(pm.title) + '</div></div>';
+  return p;
+}
+
+function payPanelHtml(pm){
+  var v = pm.volume || 1, vi = volInfo(v);
+  return '<form id="receipt" novalidate data-volume="' + v + '">' +
+    '<div class="rhead"><span>স্থিরচিত্র · পাঠক নিবন্ধন</span><b class="volume">' + esc(vi.no + ' · ' + vi.name) + '</b></div>' +
+    '<div class="rinner">' +
+    '<dialog class="pay-dialog" aria-labelledby="profileTitle">' +
+    '<header><small class="volume">' + esc(vi.no + ' · ' + vi.name) + '</small><h2 id="profileTitle">আপনার পরিচয় দিন</h2><button class="close" type="button" aria-label="বন্ধ করুন">×</button></header>' +
+    '<div class="profile">' +
+    '<label>নাম<input name="readerName" autocomplete="name" required maxlength="80" placeholder="আপনার পুরো নাম"></label>' +
+    '<label>মোবাইল নম্বর<input name="phone" autocomplete="tel" type="tel" inputmode="tel" required placeholder="01XXXXXXXXX"></label>' +
+    '<label>ঠিকানা বা এলাকা<input name="place" autocomplete="address-level2" required maxlength="100" placeholder="গ্রাম, শহর বা এলাকার নাম"></label>' +
+    '<small>পেমেন্ট যাচাই ও ভুল সংশোধনের জন্য আপনার তথ্য লেখকের ব্যক্তিগত তালিকায় রাখা হবে।</small>' +
+    '<output aria-live="polite"></output>' +
+    '<button class="primary">পরবর্তী ধাপ · TrxID →</button>' +
+    '</div></dialog>' +
+    '<button type="button" class="primary start">পাঠকের তথ্য দিন →</button>' +
+    '<output class="notice" aria-live="polite"></output>' +
+    '<div class="checkout" hidden>' +
+    '<div class="price"><span class="pay">বিকাশ</span><b>৳' + bn(PAY.price || 150) + '</b></div>' +
+    '<p class="credit"></p>' +
+    '<div class="paymentInstructions">' +
+    '<p>এই খণ্ডের জন্য একবারই টাকা পাঠাবেন। QR কোড স্ক্যান করতে না পারলে বিকাশে <strong dir="ltr">' + esc(PAY.bkash || "01725588360") + '</strong> নম্বরে <strong class="due"></strong> পাঠান। আগে পাঠিয়ে থাকলে শুধু TrxID দিন।</p>' +
+    '<div class="qr"><img src="payment/bkash-qr.jpg" alt="বিকাশ বাংলা QR কোড · ' + esc(PAY.bkash || "01725588360") + '" width="1148" height="1820"></div>' +
+    '</div>' +
+    '<div class="transfer">' +
+    '<label for="trx">বিকাশ TrxID লিখুন বা পেস্ট করুন</label>' +
+    '<input id="trx" name="trx" placeholder="ABC123XY90" autocomplete="off" autocapitalize="characters" autocorrect="off" enterkeyhint="go" spellcheck="false" aria-describedby="hint receiptState">' +
+    '<div class="hint" id="hint">বিকাশের SMS পেস্ট করলে শুধু TrxID বসবে। PIN বা OTP দেবেন না।</div>' +
+    '</div>' +
+    '<output id="receiptState" aria-live="polite"></output>' +
+    '<button class="primary">যাচাই করে খণ্ড খুলুন →</button>' +
+    '</div></div></form>';
+}
+
+function lockedPoemPage(pm, pos){
+  var p = pageEl("right");
+  var v = pm.volume || 1, vi = volInfo(v);
+  var meta = 'কবিতা ' + bn(pm.n) + (pm.dateBn ? ' · ' + esc(pm.dateBn) : '');
+  p.innerHTML = '<div class="pay-page"><div class="pay-scroll"><div class="pay-card">' +
+    '<div class="pay-lock">' + LOCK_ICON + '</div>' +
+    '<div class="pay-kicker">কবিতা ' + bn(pm.n) + ' · ' + esc(pm.title) + '</div>' +
+    '<h2>' + esc(vi.no + ' · ' + vi.name) + '</h2><div class="orn">◆</div>' +
+    '<p class="pay-note">এই কবিতাটি পড়তে খণ্ডটি খুলুন। একবার খুললে এই খণ্ডের সব কবিতা পড়া যাবে।' +
+    (PAY.freePreview ? ' প্রথম ' + bn(PAY.freePreview) + 'টি কবিতা বিনামূল্যে পড়া যায়।' : '') + '</p>' +
+    payPanelHtml(pm) +
+    '<div class="pay-safe">কাউকে PIN বা OTP দেবেন না।</div>' +
+    '</div></div>' +
+    '<div class="poem-foot"><span class="poem-meta">' + meta + '</span><span class="folio">' + bn(folioRight(pos)) + '</span></div></div>';
+  paymentUI(p.querySelector("#receipt"), v);
+  return p;
+}
+
+function applyUnlocked(poems){
+  (poems || []).forEach(function(full){
+    for (var i = 0; i < POEMS.length; i++) if (POEMS[i].n === full.n){ POEMS[i] = full; break; }
+  });
+}
+
+function paymentUI(form, volume){
+  if (!form) return;
+  var el = function(s){ return form.querySelector(s); };
+  var dialog = el("dialog"), start = el(".start"), checkout = el(".checkout"), notice = el(".notice");
+  var field = el("#trx"), status = el("#receiptState");
+  var vi = volInfo(volume);
+  var key = "sthirchitro.lastTrxId." + volume;
+  try { var saved = lsGet(key); if (saved && /^[A-Z0-9]{1,32}$/.test(saved)) field.value = saved; } catch(e){}
+  function remember(){
+    var id = field.value.trim().toUpperCase();
+    if (/^[A-Z0-9]{1,32}$/.test(id)) lsSet(key, id);
+  }
+  field.oninput = remember;
+  field.addEventListener("paste", function(event){
+    if (!event.clipboardData || field.readOnly) return;
+    event.preventDefault();
+    var text = event.clipboardData.getData("text/plain").trim();
+    var m = text.match(/^[A-Z0-9]{5,32}$/i) || text.match(/\bTrxID(?:\s*[:=-]\s*|\s+)([A-Z0-9]{5,32})\b/i);
+    var id = m ? (m[1] || m[0]) : "";
+    field.value = id ? id.toUpperCase() : "";
+    remember();
+    status.textContent = id ? "" : "শুধু TrxID কপি করে পেস্ট করুন।";
+  });
+  var profileKey = "sthirchitro.readerProfile";
+  function rememberProfile(profile){ lsSet(profileKey, JSON.stringify(profile)); }
+  function restoreProfile(){
+    try {
+      var p = JSON.parse(lsGet(profileKey) || "null");
+      if (!p || typeof p !== "object") return;
+      [["readerName", p.name], ["phone", p.phone], ["place", p.place]].forEach(function(pair){
+        var input = form.elements[pair[0]];
+        if (input && !input.value && typeof pair[1] === "string" && pair[1]) input.value = pair[1];
+      });
+    } catch(e){}
+  }
+  restoreProfile();
+  var openDialog = dialog.showModal.bind(dialog);
+  dialog.showModal = function(){ restoreProfile(); openDialog(); };
+  start.onclick = function(){ dialog.showModal(); };
+  el(".close").onclick = function(){ dialog.close(); };
+  var busy = false, useCredit = false;
+  function send(payload){
+    if (busy || !form.isConnected) return;
+    busy = true;
+    var output = dialog.open ? el("dialog output") : checkout.hidden ? notice : status;
+    output.textContent = "যাচাই চলছে…";
+    var button = dialog.open ? el("dialog .primary") : checkout.hidden ? start : el(".checkout button");
+    button.disabled = true;
+    fetch(payload ? "/check" : "/resume", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin",
+      body: JSON.stringify(Object.assign({ volume: volume }, payload || {})) })
+      .then(function(r){ return r.json(); })
+      .then(function(result){
+        if (!form.isConnected) return;
+        output.textContent = "";
+        if (result.error){ output.textContent = result.error; return; }
+        var welcome = result.linked === true ? "স্বাগতম! আপনার আগের ব্যালেন্স এই ব্রাউজারে যুক্ত হয়েছে। " : "";
+        if (result.poems){
+          applyUnlocked(result.poems);
+          field.value = "";
+          if (dialog.open) dialog.close();
+          render(0);
+        } else if (result.pending){
+          if (dialog.open) dialog.close();
+          checkout.hidden = start.hidden = true;
+          notice.textContent = "রসিদ যাচাই হচ্ছে। পেমেন্ট মিললে এই খণ্ডটি নিজে থেকেই খুলবে। আবার টাকা পাঠাবেন না।";
+          clearTimeout(payTimers[volume]);
+          payTimers[volume] = setTimeout(function(){ if (form.isConnected) send(null); else waitElsewhere(volume); }, 10000);
+        } else if (result.registered){
+          if (dialog.open) dialog.close();
+          start.hidden = true; checkout.hidden = false;
+          var ready = Number.isInteger(result.balance) && Number.isInteger(result.due);
+          useCredit = ready && result.due === 0;
+          el(".paymentInstructions").hidden = useCredit || !ready;
+          el(".transfer").hidden = useCredit;
+          el(".credit").textContent = welcome + (ready ? "ব্যালেন্স " + money(result.balance) + " · আর দিতে হবে " + money(result.due) : "ব্যালেন্স যাচাই করা যাচ্ছে না। টাকা পাঠাবেন না।");
+          el(".checkout button").textContent = useCredit ? "ব্যালেন্স থেকে ৳" + bn(PAY.price || 150) + " দিয়ে খণ্ড খুলুন →" : "যাচাই করে খণ্ড খুলুন →";
+          if (ready) el(".due").textContent = money(result.due);
+          if (payload && ready && !useCredit) field.focus();
+        } else if (!dialog.open) dialog.showModal();
+      })
+      .catch(function(){ output.textContent = "সংযোগ পাওয়া যায়নি। আবার চেষ্টা করুন।"; })
+      .then(function(){ busy = false; button.disabled = false; });
+  }
+  form.onsubmit = function(e){
+    e.preventDefault();
+    if (dialog.open){
+      var inputs = dialog.querySelectorAll("input");
+      for (var i = 0; i < inputs.length; i++) if (!inputs[i].reportValidity()) return;
+      var name = form.elements.readerName.value.trim();
+      var phone = form.elements.phone.value.replace(/[০-৯]/g, function(x){ return String(x.charCodeAt(0) - 2534); }).replace(/[\s-]/g, "").replace(/^\+?88/, "");
+      var place = form.elements.place.value.trim();
+      if (!place || /^[=+@-]/.test(place) || !name || /^[=+@-]/.test(name) || !/^01[3-9]\d{8}$/.test(phone)){
+        el("dialog output").textContent = "নাম, এলাকা ও ১১ সংখ্যার মোবাইল নম্বর যাচাই করুন।"; return;
+      }
+      rememberProfile({ name: name, phone: phone, place: place });
+      send({ profile: { name: name, phone: phone, place: place } });
+    } else if (!checkout.hidden){
+      if (useCredit) return send({ spend: true });
+      if (el(".transfer").hidden) return;
+      var id = field.value.trim().toUpperCase();
+      if (!/^[A-Z0-9]{5,32}$/.test(id)){ status.textContent = "সঠিক TrxID লিখুন।"; return; }
+      send({ id: id });
+    }
+  };
+  send(null);
+}
+// পাতা উল্টে চলে গেলেও অপেক্ষমাণ পেমেন্টের খোঁজ চলতে থাকে।
+function waitElsewhere(volume){
+  clearTimeout(payTimers[volume]);
+  payTimers[volume] = setTimeout(function(){
+    fetch("/resume", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin", body: JSON.stringify({ volume: volume }) })
+      .then(function(r){ return r.json(); })
+      .then(function(result){ if (result.poems){ applyUnlocked(result.poems); render(0); } else if (result.pending) waitElsewhere(volume); })
+      .catch(function(){ waitElsewhere(volume); });
+  }, 10000);
+}
+
 window.STHIRCHITRO = { go: go, poems: POEMS, state: state, buildPrint: buildPrint };
 })();
 </script>

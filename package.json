@@ -1,0 +1,1 @@
+{"name":"sthirchitro-reader","private":true,"scripts":{"start":"node server.mjs","build":"python build.py"},"engines":{"node":">=20.12"}}
