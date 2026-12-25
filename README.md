@@ -11,7 +11,7 @@ The book is grouped into:
 - **তৃতীয় খণ্ড · আফ্রোদিতি** — poems 138–166
 - **চতুর্থ খণ্ড · মোসাদ্দেকের রানী** — poems 167–173
 
-Each volume has a title page, and the table of contents is grouped by volume. Poems use Tiro Bangla; cover, title, and volume pages use Galada. Dates, page numbers, and reader controls are in Bengali.
+Each volume has a title page, and the table of contents is grouped by volume. Poems use BenSen Handwriting at a uniform 20px size; cover, title, and volume pages use Galada. Dates, page numbers, and reader controls are in Bengali.
 
 ## Read the book
 
@@ -47,7 +47,7 @@ You can also open `index.html` directly from the file system in Chrome or Edge. 
 | `poems-data.js` | Compiled data for all 173 poems, volume labels, and the 17 painting paths |
 | `poems/` | Individual Markdown files, `001_….md` … `173_….md` |
 | `paintings/` | Facing paintings named by poem number; 17 images are included |
-| `fonts/` | Bundled fonts: Tiro Bangla, Galada, Noto Serif Bengali, Noto Sans Bengali |
+| `fonts/` | Bundled fonts: BenSen Handwriting, Galada, Noto Serif Bengali, Noto Sans Bengali |
 | `rebuild.py` | Rebuilds `poems-data.js` from `poems/*.md` and `paintings/` |
 | `build.py` | Runs `rebuild.py` and regenerates `index.html` from `src/template.html` |
 | `open_book.bat` | Windows double-click local server launcher |

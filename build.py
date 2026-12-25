@@ -7,15 +7,14 @@ subprocess.check_call([sys.executable, os.path.join(HERE, "rebuild.py")])
 tpl = open(os.path.join(HERE, "src", "template.html"), encoding="utf-8").read()
 data = open(os.path.join(HERE, "poems-data.js"), encoding="utf-8").read()
 
-FMT = {"woff": ("woff", "font/woff"), "ttf": ("truetype", "font/ttf"), "woff2": ("woff2", "font/woff2")}
+FMT = {"woff": ("woff", "font/woff"), "ttf": ("truetype", "font/ttf"), "otf": ("opentype", "font/otf"), "woff2": ("woff2", "font/woff2")}
 
 def face(family, weight, style, src, ext):
     return "@font-face{font-family:'%s';font-style:%s;font-weight:%d;font-display:swap;src:url(%s) format('%s')}" % (family, style, weight, src, FMT[ext][0])
 
 # (family, weight, style, file)
 fonts = [
-    ("Tiro Bangla", 400, "normal", "TiroBangla-Regular.ttf"),
-    ("Tiro Bangla", 400, "italic", "TiroBangla-Italic.ttf"),
+    ("BenSen Handwriting", 400, "normal", "BenSenHandwriting-Regular.otf"),
     ("Galada", 400, "normal", "Galada-Regular.ttf"),
     ("Noto Serif Bengali", 400, "normal", "serif.woff"),
     ("Noto Serif Bengali", 600, "normal", "serif-semibold.woff"),
