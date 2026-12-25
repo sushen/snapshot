@@ -2,6 +2,8 @@
 কবিতা: সুশেন বিশ্বাস
 =====================================
 
+Live on Render: https://sthirchitro-reader.onrender.com
+
 খোলার নিয়ম
 -----------
 index.html-এ দুবার ক্লিক করুন। Chrome বা Edge-এ সরাসরি খোলে।

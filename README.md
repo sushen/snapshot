@@ -1,5 +1,7 @@
 # স্থিরচিত্র · Snapshot
 
+**Live on Render:** [https://sthirchitro-reader.onrender.com](https://sthirchitro-reader.onrender.com)
+
 **স্থিরচিত্র** (*Snapshot*) is a Bengali poetry book by **Sushen Biswas** (সুশেন বিশ্বাস (সু)). It contains **173 poems** in **four volumes**, presented as an interactive flip-through reader.
 
 The book opens directly onto a two-page spread: a minimal title page (`স্থিরচিত্র`, one horizontal line, and `সুশেন বিশ্বাস (সু)`) facing the grouped table of contents. Each poem then opens as a two-page spread: a facing painting on the left, and the poem on the right with its original line breaks, number, and date. Poem text uses **BenSen Handwriting** at a uniform 20px size. The title page and volume openers use **Galada**. On narrow screens the painting appears above the poem.
