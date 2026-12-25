@@ -7,15 +7,26 @@ subprocess.check_call([sys.executable, os.path.join(HERE, "rebuild.py")])
 tpl = open(os.path.join(HERE, "src", "template.html"), encoding="utf-8").read()
 data = open(os.path.join(HERE, "poems-data.js"), encoding="utf-8").read()
 
-def face(family, weight, src):
-    return "@font-face{font-family:'%s';font-style:normal;font-weight:%d;font-display:swap;src:url(%s) format('woff')}" % (family, weight, src)
+FMT = {"woff": ("woff", "font/woff"), "ttf": ("truetype", "font/ttf"), "woff2": ("woff2", "font/woff2")}
 
-fonts = [("Noto Serif Bengali", 400, "serif.woff"), ("Noto Serif Bengali", 600, "serif-semibold.woff"), ("Noto Sans Bengali", 400, "sans.woff")]
-folder_fonts = "\n".join(face(f, w, "'fonts/%s'" % fn) for f, w, fn in fonts)
+def face(family, weight, style, src, ext):
+    return "@font-face{font-family:'%s';font-style:%s;font-weight:%d;font-display:swap;src:url(%s) format('%s')}" % (family, style, weight, src, FMT[ext][0])
+
+# (family, weight, style, file)
+fonts = [
+    ("Tiro Bangla", 400, "normal", "TiroBangla-Regular.ttf"),
+    ("Tiro Bangla", 400, "italic", "TiroBangla-Italic.ttf"),
+    ("Galada", 400, "normal", "Galada-Regular.ttf"),
+    ("Noto Serif Bengali", 400, "normal", "serif.woff"),
+    ("Noto Serif Bengali", 600, "normal", "serif-semibold.woff"),
+    ("Noto Sans Bengali", 400, "normal", "sans.woff"),
+]
+folder_fonts = "\n".join(face(f, w, st, "'fonts/%s'" % fn, fn.rsplit(".", 1)[1]) for f, w, st, fn in fonts)
 inl = []
-for f, w, fn in fonts:
+for f, w, st, fn in fonts:
+    ext = fn.rsplit(".", 1)[1]
     b = base64.b64encode(open(os.path.join(HERE, "fonts", fn), "rb").read()).decode()
-    inl.append(face(f, w, "url(data:font/woff;base64,%s)" % b))
+    inl.append(face(f, w, st, "url(data:%s;base64,%s)" % (FMT[ext][1], b), ext))
 folder = tpl.replace("/*FONTS*/", folder_fonts).replace("<!--DATA-->", '<script src="poems-data.js"></script>')
 single = tpl.replace("/*FONTS*/", "\n".join(inl)).replace("<!--DATA-->", "<script>\n" + data + "</script>")
 open(os.path.join(HERE, "index.html"), "w", encoding="utf-8").write(folder)
