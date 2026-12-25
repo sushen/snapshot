@@ -222,8 +222,8 @@ footer .pos{min-width:190px;text-align:center;color:#e7e0c8;font-size:14px}
 .drawer-foot button{font-size:13px;color:var(--muted);border:1px solid var(--rule);border-radius:4px}
 
 /* ---------- mobile single-page mode ---------- */
-body.mobile{overflow:auto}
-body.mobile #stage{display:block;padding:14px 10px 20px;perspective:none}
+body.mobile{overflow:auto;height:auto;min-height:100%}
+body.mobile #stage{display:block;padding:14px 10px 112px;perspective:none}
 body.mobile .book{width:100%;height:auto;display:flex;flex-direction:column;gap:16px}
 body.mobile .book:before,body.mobile .book:after{display:none}
 body.mobile .page{width:100%;height:auto;border-radius:6px!important;box-shadow:0 8px 24px var(--shadow)!important}
@@ -251,7 +251,7 @@ body.mobile header{padding:6px 10px;flex-wrap:wrap}
 body.mobile .brand{font-size:19px}
 body.mobile .brand small{display:none}
 body.mobile .tools .lbl{display:none}
-body.mobile footer{position:sticky;bottom:0;flex-wrap:wrap;padding:6px 8px;gap:4px}
+body.mobile footer{position:fixed;left:0;right:0;bottom:0;flex-wrap:wrap;padding:6px 8px;gap:4px}
 body.mobile footer .pos{min-width:120px}
 
 /* ---------- print / PDF ---------- */
@@ -325,10 +325,10 @@ html[data-theme=night] #receipt .pay{color:#f08ab5}
 .pay-safe{font-size:13px;color:var(--muted);margin-top:8px}
 dialog.pay-dialog{width:min(430px,94vw);max-height:92dvh;padding:0;border:0;border-radius:18px;background:var(--paper);color:var(--ink);box-shadow:0 24px 80px #04282155;text-align:left;font:15px/1.65 var(--sans)}
 dialog.pay-dialog::backdrop{background:#062d28aa;backdrop-filter:blur(4px)}
-dialog.pay-dialog header{background:linear-gradient(115deg,var(--cover-2),var(--cover-1));color:#fffaf1;padding:18px 22px;position:relative}
-dialog.pay-dialog header small{color:var(--gold)}
+dialog.pay-dialog header{background:linear-gradient(115deg,var(--cover-2),var(--cover-1));color:#fffaf1;padding:18px 56px 18px 22px;position:relative}
+dialog.pay-dialog header small{color:var(--gold);display:block}
 dialog.pay-dialog h2{color:inherit;margin:4px 0 0;font:400 26px/1.5 var(--display)}
-dialog.pay-dialog .close{position:absolute;left:8px;top:8px;width:44px;height:44px;background:none;border:0;color:white;font-size:26px}
+dialog.pay-dialog .close{position:absolute;right:10px;top:10px;width:44px;height:44px;background:none;border:0;color:white;font-size:26px;display:flex;align-items:center;justify-content:center}
 dialog.pay-dialog .profile{padding:18px 22px 22px;display:grid;gap:12px}
 dialog.pay-dialog label{display:block;font-weight:600}
 dialog.pay-dialog input{display:block;width:100%;height:44px;font:16px var(--sans);margin:5px 0 0;background:var(--mat);border:1px solid var(--rule);border-radius:9px;color:var(--ink);padding:0 12px;box-sizing:border-box}

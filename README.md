@@ -8,7 +8,7 @@ The book opens directly onto a two-page spread: a minimal title page (`স্থ
 
 Serve the repository root with the included Node server. Locally, every poem stays open for the author’s preview.
 
-**Windows:** double-click `open_book.bat`. It starts `server.mjs` when Node is available and opens [http://localhost:8000](http://localhost:8000).
+**Windows:** double-click `open_book.bat`. It starts `server.mjs` when Node is available and opens [http://localhost:8000](http://localhost:8000). To test the bKash paywall locally, double-click `open_book_with_payment.bat`, which starts the same server with `PAYWALL=1` on port `8001` and opens [http://localhost:8001](http://localhost:8001).
 
 **Any system with Node 20.12+:**
 
