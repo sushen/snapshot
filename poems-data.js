@@ -37,7 +37,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "002_কোথায়_হারালে_মোরা_ফিরি.md",
-  "painting": null,
+  "painting": "paintings/002.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -58,7 +58,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "003_ইতির_দোহাই.md",
-  "painting": null,
+  "painting": "paintings/003.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -77,7 +77,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সন্ন্যাসী সু"
   ],
   "file": "004_অনেক_দিনের_অঘুমন্ত.md",
-  "painting": null,
+  "painting": "paintings/004.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -97,7 +97,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "005_মানুষ_নিজেকেই_ভালোবাসে.md",
-  "painting": null,
+  "painting": "paintings/005.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -117,7 +117,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "006_নিজেকে_অর্থহীন_ভাবে.md",
-  "painting": null,
+  "painting": "paintings/006.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -132,7 +132,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "007_নাগরাজ_ঝলসে_যায়.md",
-  "painting": null,
+  "painting": "paintings/007.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -155,7 +155,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "008_জোনাকিটাই_জানান_দেয়.md",
-  "painting": null,
+  "painting": "paintings/008.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -174,7 +174,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "009_বেশি_পৃষ্ঠার_বই.md",
-  "painting": null,
+  "painting": "paintings/009.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -196,7 +196,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "010_মন_আর_হৃদয়কে.md",
-  "painting": null,
+  "painting": "paintings/010.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -217,7 +217,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "011_শব্দের_মধ্যেই_প্রেম.md",
-  "painting": null,
+  "painting": "paintings/011.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -239,7 +239,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "012_ভোলগার_লালে_পোড়া_যায়_শ্রমিক.md",
-  "painting": "paintings/012.jpg",
+  "painting": "paintings/012.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -256,7 +256,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "013_আকরে_ধরা_শ্যাওলারা.md",
-  "painting": "paintings/013.jpg",
+  "painting": "paintings/013.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -273,7 +273,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "014_অশ্বত্থের_জরিয়ে_ধরা_বট.md",
-  "painting": null,
+  "painting": "paintings/014.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -289,7 +289,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "015_পাখি_উড়ে_আছে.md",
-  "painting": null,
+  "painting": "paintings/015.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -307,7 +307,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "016_অন্ধকারে_আলো_এসে.md",
-  "painting": null,
+  "painting": "paintings/016.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -322,7 +322,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "017_ধুসরতাই_নতুন_লাল.md",
-  "painting": "paintings/017.jpg",
+  "painting": "paintings/017.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -338,7 +338,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "018_আত্মা_মিশে_যাচ্ছে.md",
-  "painting": null,
+  "painting": "paintings/018.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -355,7 +355,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "019_শব্দ_মিশে_যাচ্ছে.md",
-  "painting": null,
+  "painting": "paintings/019.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -372,7 +372,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "020_ঘোলা_কুয়াশার_মত_স্মৃতি.md",
-  "painting": null,
+  "painting": "paintings/020.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -389,7 +389,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "021_ভেঙ্গেচুরে_আসলে.md",
-  "painting": null,
+  "painting": "paintings/021.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -405,7 +405,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "022_যেখানে_এসে_সবকিছু_থেমে_যায়.md",
-  "painting": null,
+  "painting": "paintings/022.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -423,7 +423,7 @@ window.STHIRCHITRO_POEMS = [
    "-- কিন্নরীয় ডানা"
   ],
   "file": "023_অতটুকু_সাহসের.md",
-  "painting": null,
+  "painting": "paintings/023.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -440,7 +440,7 @@ window.STHIRCHITRO_POEMS = [
    "-- কিন্নরীয়"
   ],
   "file": "024_যা_মোরা_লুকিয়ে_রাখি.md",
-  "painting": null,
+  "painting": "paintings/024.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -462,7 +462,7 @@ window.STHIRCHITRO_POEMS = [
    "-- কিন্নরীর দড়জা"
   ],
   "file": "025_সচ্ছ_মেঘের_মতই_আমি_আছি.md",
-  "painting": null,
+  "painting": "paintings/025.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -483,7 +483,7 @@ window.STHIRCHITRO_POEMS = [
    "-- বিরতির কিন্নরী"
   ],
   "file": "026_কিন্নরীর_সাথে_মধ্যরাতে.md",
-  "painting": null,
+  "painting": "paintings/026.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -503,7 +503,7 @@ window.STHIRCHITRO_POEMS = [
    "-- বোগেনভিলিয়াকে"
   ],
   "file": "027_তোমায়_দেখলেই_সুস্থ_হোয়ে_যেতাম.md",
-  "painting": null,
+  "painting": "paintings/027.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -520,7 +520,7 @@ window.STHIRCHITRO_POEMS = [
    "তোমার কাছে জলতীর্থ ঋনি।"
   ],
   "file": "028_আপসোস_পাহাড়ের_মোড়_ঘোড়া.md",
-  "painting": null,
+  "painting": "paintings/028.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -539,7 +539,7 @@ window.STHIRCHITRO_POEMS = [
    "-- মা সব জানে"
   ],
   "file": "029_মা_জানে_আমি_বোকা.md",
-  "painting": null,
+  "painting": "paintings/029.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -557,7 +557,7 @@ window.STHIRCHITRO_POEMS = [
    "-- মনযুদ্ধের দামামা"
   ],
   "file": "030_পুরুষদের_পৃথিবী_গ্যাছে.md",
-  "painting": null,
+  "painting": "paintings/030.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -575,7 +575,7 @@ window.STHIRCHITRO_POEMS = [
    "-- ভোর শেষরাত"
   ],
   "file": "031_প্রত্যাসার_স্বপ্ন_ভেঙ্গে.md",
-  "painting": null,
+  "painting": "paintings/031.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -599,7 +599,7 @@ window.STHIRCHITRO_POEMS = [
    "-- এলিয়েন"
   ],
   "file": "032_কখনো_কখনো_মাঝে_মাঝেই.md",
-  "painting": null,
+  "painting": "paintings/032.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -620,7 +620,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সন্নাস"
   ],
   "file": "033_মহাযুগের_পড়ে_রুহ_উড়ছে.md",
-  "painting": null,
+  "painting": "paintings/033.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -637,7 +637,7 @@ window.STHIRCHITRO_POEMS = [
    "-- পথের শেষে তাকিয়ে"
   ],
   "file": "034_বছরের_পড়_বছর.md",
-  "painting": null,
+  "painting": "paintings/034.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -666,7 +666,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সমতটিয় বটেশ্বর"
   ],
   "file": "035_মেঘ_হলেই.md",
-  "painting": null,
+  "painting": "paintings/035.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -687,7 +687,7 @@ window.STHIRCHITRO_POEMS = [
    "-- গ্রহন"
   ],
   "file": "036_গ্রহনে_খুজো.md",
-  "painting": null,
+  "painting": "paintings/036.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -704,7 +704,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সেই মুখ"
   ],
   "file": "037_স্মৃতির_চারণ.md",
-  "painting": null,
+  "painting": "paintings/037.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -722,7 +722,7 @@ window.STHIRCHITRO_POEMS = [
    "-- প্রনায়া"
   ],
   "file": "038_তোমারে_আমি.md",
-  "painting": null,
+  "painting": "paintings/038.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -743,7 +743,7 @@ window.STHIRCHITRO_POEMS = [
    "-- বিবমিষা"
   ],
   "file": "039_দেবী_পক্ষে_নরকবাস.md",
-  "painting": null,
+  "painting": "paintings/039.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -766,7 +766,7 @@ window.STHIRCHITRO_POEMS = [
    "-- ভির"
   ],
   "file": "040_দেখ_ভাই_সন্নাসী_মানেই_চরিত্রহীন.md",
-  "painting": null,
+  "painting": "paintings/040.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -807,7 +807,7 @@ window.STHIRCHITRO_POEMS = [
    "-- ব্লক নাম্বার"
   ],
   "file": "041_ব্লক_করা_নাম্বারে_কল_দিতে_ভালোই_লাগে.md",
-  "painting": null,
+  "painting": "paintings/041.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -825,7 +825,7 @@ window.STHIRCHITRO_POEMS = [
    "-- কুসংস্কার"
   ],
   "file": "042_এদেশের_অহিদুরাও_হিন্দু.md",
-  "painting": null,
+  "painting": "paintings/042.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -843,7 +843,7 @@ window.STHIRCHITRO_POEMS = [
    "-- অতটুকুই"
   ],
   "file": "043_তোমার_মুখস্মৃতি_যদি_দিত.md",
-  "painting": null,
+  "painting": "paintings/043.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -866,7 +866,7 @@ window.STHIRCHITRO_POEMS = [
    "-- চুমু"
   ],
   "file": "044_বৈশাখি_এক_ঝড়_বইছে_মনে.md",
-  "painting": null,
+  "painting": "paintings/044.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -894,7 +894,7 @@ window.STHIRCHITRO_POEMS = [
    "-- দেশপ্রমিক"
   ],
   "file": "045_ভূমিপুত্ররা_খুজে_বের_করে.md",
-  "painting": null,
+  "painting": "paintings/045.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -927,7 +927,7 @@ window.STHIRCHITRO_POEMS = [
    "-- কুকুরের এক কাপ চা"
   ],
   "file": "046_রাজকুমারী_কি_নিরিহ_কুকুর_আর.md",
-  "painting": null,
+  "painting": "paintings/046.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -945,7 +945,7 @@ window.STHIRCHITRO_POEMS = [
    "-- বরিশালেই বাসমতি"
   ],
   "file": "047_বাসমতির_বাসে.md",
-  "painting": null,
+  "painting": "paintings/047.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -963,7 +963,7 @@ window.STHIRCHITRO_POEMS = [
    "-- অর্ধপ্রেম"
   ],
   "file": "048_নদী_পাড়ের_আশায়.md",
-  "painting": null,
+  "painting": "paintings/048.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -991,7 +991,7 @@ window.STHIRCHITRO_POEMS = [
    "-- ভূমিপুত্র"
   ],
   "file": "049_ভূমিপুত্ররাই_থাকে.md",
-  "painting": null,
+  "painting": "paintings/049.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1018,7 +1018,7 @@ window.STHIRCHITRO_POEMS = [
    "-- জীবনের বনলতা"
   ],
   "file": "050_একটা_বনলতা_মুকুলে.md",
-  "painting": null,
+  "painting": "paintings/050.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1036,7 +1036,7 @@ window.STHIRCHITRO_POEMS = [
    "-- গনতান্ত্রিক রাজনীতি"
   ],
   "file": "051_রাবার_যতটুকু_টানলে_ছিরেনা.md",
-  "painting": null,
+  "painting": "paintings/051.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1078,7 +1078,7 @@ window.STHIRCHITRO_POEMS = [
    "-- বি-রতি"
   ],
   "file": "052_ট্যাটু_চন্দন_দিয়াই_ভালো_হয়.md",
-  "painting": null,
+  "painting": "paintings/052.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1095,7 +1095,7 @@ window.STHIRCHITRO_POEMS = [
    "-- মানবিক চুবনি"
   ],
   "file": "053_এই_দ্যাশে_কত_জায়গার_তোন_আইলো_সাদা_চামরা.md",
-  "painting": null,
+  "painting": "paintings/053.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1134,7 +1134,7 @@ window.STHIRCHITRO_POEMS = [
    "Once Someone told me. How much I love her. I told her I feel Iike I love her age of the univers."
   ],
   "file": "054_প্রয়োজন_থেকেই_প্রেম.md",
-  "painting": null,
+  "painting": "paintings/054.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1157,7 +1157,7 @@ window.STHIRCHITRO_POEMS = [
    "-- অমানবিক আবিষ্কার"
   ],
   "file": "055_ল্যান্ড_ক্রুসেড.md",
-  "painting": null,
+  "painting": "paintings/055.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1183,7 +1183,7 @@ window.STHIRCHITRO_POEMS = [
    "-- যাত্রা"
   ],
   "file": "056_সুরক্ষার_রাজনৈতি_বন্ধ_না_করলে.md",
-  "painting": null,
+  "painting": "paintings/056.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1208,7 +1208,7 @@ window.STHIRCHITRO_POEMS = [
    "-- বিশ্বাস"
   ],
   "file": "057_ফলস_ফ্লাগ_থেকে_ফলস_ফ্লাগ.md",
-  "painting": null,
+  "painting": "paintings/057.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1228,7 +1228,7 @@ window.STHIRCHITRO_POEMS = [
    "সাদা চামরা লাল বানাই।"
   ],
   "file": "058_ইনডক্টারিসন_মানে_মগজধোলাই.md",
-  "painting": null,
+  "painting": "paintings/058.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1260,7 +1260,7 @@ window.STHIRCHITRO_POEMS = [
    "-- মানবতা"
   ],
   "file": "059_চুরি_করতে_দেবে.md",
-  "painting": null,
+  "painting": "paintings/059.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1286,7 +1286,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সত্যিবলা"
   ],
   "file": "060_যে_সত্য_বলতে_জানেনা.md",
-  "painting": null,
+  "painting": "paintings/060.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1310,7 +1310,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সহযোদ্ধা"
   ],
   "file": "061_বন্ধুর_সাথে_চাতুরি_হইলে.md",
-  "painting": null,
+  "painting": "paintings/061.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1333,7 +1333,7 @@ window.STHIRCHITRO_POEMS = [
    "--- বন্য"
   ],
   "file": "062_বাচিয়ে_রাখার_পর্যাপ্ত_ব্যাবস্থা_নেই.md",
-  "painting": null,
+  "painting": "paintings/062.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1351,7 +1351,7 @@ window.STHIRCHITRO_POEMS = [
    "-- পূর্নিমায়।"
   ],
   "file": "063_মহাবিশ্বের_প্রান্ত_প্রজন্ত.md",
-  "painting": null,
+  "painting": "paintings/063.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1384,7 +1384,7 @@ window.STHIRCHITRO_POEMS = [
    "-- বসন্ত"
   ],
   "file": "064_কাঠালিচাপার_সুবাস_ছরাতে.md",
-  "painting": null,
+  "painting": "paintings/064.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1407,7 +1407,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সহাবস্থান"
   ],
   "file": "065_আবাসস্থল_এর_উপর_আঘাত_আসলে.md",
-  "painting": null,
+  "painting": "paintings/065.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1428,7 +1428,7 @@ window.STHIRCHITRO_POEMS = [
    "শেখ।"
   ],
   "file": "066_লিলিথকে_শুধুই_কথা_রাখার_জন্য.md",
-  "painting": null,
+  "painting": "paintings/066.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1449,7 +1449,7 @@ window.STHIRCHITRO_POEMS = [
    "মুখোমুখি শুধু চাহিবার।"
   ],
   "file": "067_ডাকাতি_আতঙ্কে_থাকা_জনপদে.md",
-  "painting": null,
+  "painting": "paintings/067.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1482,7 +1482,7 @@ window.STHIRCHITRO_POEMS = [
    "-- জলপরী"
   ],
   "file": "068_আল্লার_তীর্থথেকে_অন্তঃসত্ত্বা_জলপরীরা_আস.md",
-  "painting": null,
+  "painting": "paintings/068.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1502,7 +1502,7 @@ window.STHIRCHITRO_POEMS = [
    "সরলতা মানে বোকামি না।"
   ],
   "file": "069_এক_পাহাড়ি_তরুনিকে.md",
-  "painting": null,
+  "painting": "paintings/069.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1522,7 +1522,7 @@ window.STHIRCHITRO_POEMS = [
    "আধিপত্য চাইলে বিনিময়ও বন্ধ।"
   ],
   "file": "070_ভিয়েতনাম_আলাদা_রাস্ট্রই.md",
-  "painting": null,
+  "painting": "paintings/070.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1543,7 +1543,7 @@ window.STHIRCHITRO_POEMS = [
    "খৃষ্টান, ইহুদি, মুসলিম এখানে ধর্মযুদ্ধহীন।"
   ],
   "file": "071_বাংলার_অন্দোলনগুলো_মূলত.md",
-  "painting": null,
+  "painting": "paintings/071.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1556,7 +1556,7 @@ window.STHIRCHITRO_POEMS = [
    "যত যাই পড়ি শুধু শব্দে তুমিয়েই ভাসো।"
   ],
   "file": "072_যত_যাই_পড়ি_শুধু_শব্দে_তুমিয়েই_ভাসো.md",
-  "painting": null,
+  "painting": "paintings/072.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1604,7 +1604,7 @@ window.STHIRCHITRO_POEMS = [
    "থাকার জন্যেও লাগে স্পষ্ট বায়না।"
   ],
   "file": "073_কখনও_কখনও_তোমাকে.md",
-  "painting": null,
+  "painting": "paintings/073.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1629,7 +1629,7 @@ window.STHIRCHITRO_POEMS = [
    "এটা ছিল একটা ছোটা।"
   ],
   "file": "074_যতক্ষণ_পাড়ি_করবো.md",
-  "painting": null,
+  "painting": "paintings/074.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1643,7 +1643,7 @@ window.STHIRCHITRO_POEMS = [
    "প্রসাঙ্গিক মনে হয়।"
   ],
   "file": "075_তুমি_থাকলে_পুরানোদেরও.md",
-  "painting": null,
+  "painting": "paintings/075.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1660,7 +1660,7 @@ window.STHIRCHITRO_POEMS = [
    "বাজছে কোননা কোন সুরে।"
   ],
   "file": "076_ঘৃনার_উজুহাতে_পাড়িনা_আবার.md",
-  "painting": null,
+  "painting": "paintings/076.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1681,7 +1681,7 @@ window.STHIRCHITRO_POEMS = [
    "সেই রাজ্য স্বর্গের ভৎসনায় গায়।"
   ],
   "file": "077_মাতৃতান্ত্রিক_সমাজের_ছোপ_ছোপ_দানা.md",
-  "painting": null,
+  "painting": "paintings/077.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1707,7 +1707,7 @@ window.STHIRCHITRO_POEMS = [
    "তাকে উজ্জাপনের উপযুক্ত হওয়া।"
   ],
   "file": "078_জীবনটা_জব_ট্রান্সফার_করার_মতনা.md",
-  "painting": null,
+  "painting": "paintings/078.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1726,7 +1726,7 @@ window.STHIRCHITRO_POEMS = [
    "-- এফস্টিন ফাইল"
   ],
   "file": "079_যে_পৃথিবী_বেচে_আছে_মুরগীকে_অত্যাচার_করে.md",
-  "painting": null,
+  "painting": "paintings/079.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1746,7 +1746,7 @@ window.STHIRCHITRO_POEMS = [
    "আমি চাই সেই প্রেম যা অন্ততনৈশব্দে ঢুবায়।"
   ],
   "file": "080_প্রেম.md",
-  "painting": null,
+  "painting": "paintings/080.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1765,7 +1765,7 @@ window.STHIRCHITRO_POEMS = [
    "বোঝার থেকে অনেক তারাতারি।"
   ],
   "file": "081_কনফিডেন্স_মানে_কি.md",
-  "painting": null,
+  "painting": "paintings/081.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1782,7 +1782,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সময় ১"
   ],
   "file": "082_ঘড়ি_হাড়িয়ে_গেছে_সমুদ্রে_নেমে.md",
-  "painting": null,
+  "painting": "paintings/082.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1804,7 +1804,7 @@ window.STHIRCHITRO_POEMS = [
    "এর মঝে"
   ],
   "file": "083_জলতীর্থের_মেয়ে.md",
-  "painting": null,
+  "painting": "paintings/083.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1831,7 +1831,7 @@ window.STHIRCHITRO_POEMS = [
    "মানুষ হওয়া যায়।"
   ],
   "file": "084_পরোমিতা_চিলির_পাহাড়ে.md",
-  "painting": null,
+  "painting": "paintings/084.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1868,7 +1868,7 @@ window.STHIRCHITRO_POEMS = [
    "তোমার মাটি অপেক্ষা করে।"
   ],
   "file": "085_জলতীর্থ.md",
-  "painting": "paintings/085.jpg",
+  "painting": "paintings/085.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1888,7 +1888,7 @@ window.STHIRCHITRO_POEMS = [
    "তান্ডবেরই শ্রান্তি শান্তিতে পৌছায়।"
   ],
   "file": "086_তুমি_এসেছিলে_চরম_অসময়ে.md",
-  "painting": null,
+  "painting": "paintings/086.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1904,7 +1904,7 @@ window.STHIRCHITRO_POEMS = [
    "তার পড়োয়া নাই।"
   ],
   "file": "087_পাখির_মত_গাই.md",
-  "painting": null,
+  "painting": "paintings/087.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1920,7 +1920,7 @@ window.STHIRCHITRO_POEMS = [
    "আমি যাযাবর।"
   ],
   "file": "088_তোমার_হোচ্ছে_বসতি.md",
-  "painting": null,
+  "painting": "paintings/088.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1948,7 +1948,7 @@ window.STHIRCHITRO_POEMS = [
    "উর্ধ গগন।"
   ],
   "file": "089_বুদ্ধ_যত্নে_বেড়েছিল.md",
-  "painting": null,
+  "painting": "paintings/089.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1962,7 +1962,7 @@ window.STHIRCHITRO_POEMS = [
    "ফাপড়া হৃদয়ে রক্ত ভেজা তোমার নামের অরন্য।"
   ],
   "file": "090_শেষ_প্রান্তে_যেখানে_আর_বেড়ে_যায়_শূন্য.md",
-  "painting": null,
+  "painting": "paintings/090.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -1986,7 +1986,7 @@ window.STHIRCHITRO_POEMS = [
    "নির্বান নয়।"
   ],
   "file": "091_ভুকম্পনের_শরীরে.md",
-  "painting": null,
+  "painting": "paintings/091.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2002,7 +2002,7 @@ window.STHIRCHITRO_POEMS = [
    "হাসি মুখ আলিঙ্গন।"
   ],
   "file": "092_বেশি_সত্য_হৃদয়ে_খরন.md",
-  "painting": null,
+  "painting": "paintings/092.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2024,7 +2024,7 @@ window.STHIRCHITRO_POEMS = [
    "ফোকলা দাতের হাসিতে গা মাখি।"
   ],
   "file": "093_বন্দেমাতরম_বাদ_দিয়ে.md",
-  "painting": null,
+  "painting": "paintings/093.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2039,7 +2039,7 @@ window.STHIRCHITRO_POEMS = [
    "মৌলবাদ নিপাত যাবে চাপাই নবাবের আমে।"
   ],
   "file": "094_মিক্স_ম্যারেজের_দমে.md",
-  "painting": null,
+  "painting": "paintings/094.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2053,7 +2053,7 @@ window.STHIRCHITRO_POEMS = [
    "উডি অ্যালেনের নাম।"
   ],
   "file": "095_শব্দের_দমে_দাম.md",
-  "painting": null,
+  "painting": "paintings/095.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2066,7 +2066,7 @@ window.STHIRCHITRO_POEMS = [
    "বোধের বোধদয়ও জোরা প্রেমে জোর করে হয়।"
   ],
   "file": "096_বোধের_বোধদয়ও_জোরা_প্রেমে_জোর_করে_হয়.md",
-  "painting": null,
+  "painting": "paintings/096.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2083,7 +2083,7 @@ window.STHIRCHITRO_POEMS = [
    "--- লক্ষীর পাঁচা ৯"
   ],
   "file": "097_একা_মেয়ে_রাত_অনেক_যাতায়াতকাল.md",
-  "painting": null,
+  "painting": "paintings/097.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2103,7 +2103,7 @@ window.STHIRCHITRO_POEMS = [
    "অস্তিত্ব নীরে নিয়ে আসে।"
   ],
   "file": "098_দুরের_অবয়ব_ধুসর_হোয়ে_আসে.md",
-  "painting": null,
+  "painting": "paintings/098.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2123,7 +2123,7 @@ window.STHIRCHITRO_POEMS = [
    "পেয়েছি আমি বাকে।"
   ],
   "file": "099_কালোমেঘে_আজ_বিদ্যুৎতের_সাজ.md",
-  "painting": null,
+  "painting": "paintings/099.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2143,7 +2143,7 @@ window.STHIRCHITRO_POEMS = [
    "সইবেনা মন।"
   ],
   "file": "100_ওর_সাথে_কি_মোর.md",
-  "painting": null,
+  "painting": "paintings/100.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2173,7 +2173,7 @@ window.STHIRCHITRO_POEMS = [
    "আচে ছাছে একটু লবন।।"
   ],
   "file": "101_অল্প_আচের_রাধা.md",
-  "painting": null,
+  "painting": "paintings/101.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2209,7 +2209,7 @@ window.STHIRCHITRO_POEMS = [
    "ভালো ঝৃমবৃস্টির রাত।"
   ],
   "file": "102_ভালো_থেক_রাত_শূন্য_অবসাদ.md",
-  "painting": null,
+  "painting": "paintings/102.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2229,7 +2229,7 @@ window.STHIRCHITRO_POEMS = [
    "বিদ্যার দৌড়ঝাপে রাধা ভোরে ছোটে।"
   ],
   "file": "103_যতটুকু_দিলে_মানুষ_বাচে.md",
-  "painting": null,
+  "painting": "paintings/103.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2249,7 +2249,7 @@ window.STHIRCHITRO_POEMS = [
    "অত কাছে অশরীরী প্রশ্রয়।"
   ],
   "file": "104_কুর্নিস_তোমার_চোখ_ছোয়না.md",
-  "painting": null,
+  "painting": "paintings/104.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2269,7 +2269,7 @@ window.STHIRCHITRO_POEMS = [
    "পুষ্পবৃক্ষে সঞ্চিবনি বাজবে হৃদয়।"
   ],
   "file": "105_সুখি_সুখি_চেহারার_অভিনয়.md",
-  "painting": null,
+  "painting": "paintings/105.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2287,7 +2287,7 @@ window.STHIRCHITRO_POEMS = [
    "এরুপ রুপকল্পে ঈশ্বর সত্বা।"
   ],
   "file": "106_গভির_প্রেমে_ত্রিযোগ_হয়.md",
-  "painting": null,
+  "painting": "paintings/106.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2311,7 +2311,7 @@ window.STHIRCHITRO_POEMS = [
    "শ্বাসে থাকব কোপ্পুরীয় শীতল বাতাস।"
   ],
   "file": "107_মানুষের_শোক_কৃত্তিমতা_বুঝে_যায়.md",
-  "painting": null,
+  "painting": "paintings/107.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2343,7 +2343,7 @@ window.STHIRCHITRO_POEMS = [
    "প্রজ্ঞার কপালের তাই কৃষ্ণপক্ষ ফল।"
   ],
   "file": "108_জমেছে_অনেক_ঋন.md",
-  "painting": null,
+  "painting": "paintings/108.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2370,7 +2370,7 @@ window.STHIRCHITRO_POEMS = [
    "এ ভূমি কর্ষকের ভূমি।"
   ],
   "file": "109_কারা_যে_বাঙ্গালী_হোয়ে_আজ_চায়.md",
-  "painting": null,
+  "painting": "paintings/109.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2392,7 +2392,7 @@ window.STHIRCHITRO_POEMS = [
    "বর্ষানীম তান্ডবের ধুমে।"
   ],
   "file": "110_বাতাস_আসে_যায়.md",
-  "painting": null,
+  "painting": "paintings/110.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2412,7 +2412,7 @@ window.STHIRCHITRO_POEMS = [
    "সমুদ্রালিঙ্গন হাসবে না।"
   ],
   "file": "111_অভিশাপে_শব্দ_তোমার_আসবে_না.md",
-  "painting": null,
+  "painting": "paintings/111.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2442,7 +2442,7 @@ window.STHIRCHITRO_POEMS = [
    "সবকিছু ঠিকাছে কেটে পড়ো।"
   ],
   "file": "112_সেই_মানুষ_থেকে_দুরে_যাও.md",
-  "painting": null,
+  "painting": "paintings/112.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2465,7 +2465,7 @@ window.STHIRCHITRO_POEMS = [
    "তারা চায়না আজ কেউ ছেরে যাক ভূমি।"
   ],
   "file": "113_কাল_সারাদিন_ক্লান্ত_দুটি_প্রানের.md",
-  "painting": null,
+  "painting": "paintings/113.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2485,7 +2485,7 @@ window.STHIRCHITRO_POEMS = [
    "স্মৃতি কথাতেই মেলে।"
   ],
   "file": "114_শহরের_বড়_বৃষ্টিতে_কাল.md",
-  "painting": null,
+  "painting": "paintings/114.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2505,7 +2505,7 @@ window.STHIRCHITRO_POEMS = [
    "সন্তান তোমার জরিয়ে তুমি নাসো।"
   ],
   "file": "115_সবটাই_যাকে_বাসো.md",
-  "painting": null,
+  "painting": "paintings/115.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2525,7 +2525,7 @@ window.STHIRCHITRO_POEMS = [
    "ক্ষনে ক্ষনে চোখ জ্বলে।"
   ],
   "file": "116_সে_জানে_আমি_তৈরী_নই.md",
-  "painting": null,
+  "painting": "paintings/116.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2549,7 +2549,7 @@ window.STHIRCHITRO_POEMS = [
    "মায়া মায়া চোখ তার শুদ্ধ কাবেরী।"
   ],
   "file": "117_সবাই_ভালো_থাক_শব্দ_মুখর.md",
-  "painting": null,
+  "painting": "paintings/117.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2573,7 +2573,7 @@ window.STHIRCHITRO_POEMS = [
    "কেপে ওঠা শিৎকারে মহাকাল শান্ত।"
   ],
   "file": "118_তিনি_যেমনি_বোঝে_তার_রুহ.md",
-  "painting": null,
+  "painting": "paintings/118.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2591,7 +2591,7 @@ window.STHIRCHITRO_POEMS = [
    "আশিরিরিরা উদোম গায়ে ঘোড়ে।"
   ],
   "file": "119_এক_সন্ন্যাসীনির_হাত_ধোরেছিলাম.md",
-  "painting": null,
+  "painting": "paintings/119.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2620,7 +2620,7 @@ window.STHIRCHITRO_POEMS = [
    "২২ শে এপ্রিল শেষ রাতে লেখা।"
   ],
   "file": "120_গতির_স্নেহে_ধুলো_ভরা_পথে_রাতের_অন্ধকার.md",
-  "painting": null,
+  "painting": "paintings/120.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2637,7 +2637,7 @@ window.STHIRCHITRO_POEMS = [
    "তা প্লেজারে বিকলাঙ্গ সঙ্গিতে পূর্নাঙ্গ।"
   ],
   "file": "121_সঙ্গ_আর_সঙ্গিতে_বিশ্বাসই_যৌনতা.md",
-  "painting": null,
+  "painting": "paintings/121.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2657,7 +2657,7 @@ window.STHIRCHITRO_POEMS = [
    "বলবে নীতি প্লেইন স্লেট।"
   ],
   "file": "122_গা_গুলিতে_দালির_ঘোড়া.md",
-  "painting": null,
+  "painting": "paintings/122.png",
   "volume": 1,
   "volumeName": "প্রথম খণ্ড — স্থিরচিত্র"
  },
@@ -2683,7 +2683,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "123_যখন_কুঠুরি_রুমে.md",
-  "painting": null,
+  "painting": "paintings/123.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2705,7 +2705,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "124_কাঠগোলাপ_১২.md",
-  "painting": "paintings/124.jpg",
+  "painting": "paintings/124.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2724,7 +2724,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "125_আমারো_একটা_কাঠগোলাপ_আছে.md",
-  "painting": null,
+  "painting": "paintings/125.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2748,7 +2748,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "126_পুরানো_কাঠগোলাপ.md",
-  "painting": "paintings/126.jpg",
+  "painting": "paintings/126.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2766,7 +2766,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "127_কাঠগোলাপ_১১.md",
-  "painting": "paintings/127.jpg",
+  "painting": "paintings/127.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2783,7 +2783,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "128_কাঠগোলাপ_১০.md",
-  "painting": "paintings/128.jpg",
+  "painting": "paintings/128.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2805,7 +2805,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "129_কাঠগোলাপের_কি_দরকার.md",
-  "painting": "paintings/129.jpg",
+  "painting": "paintings/129.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2823,7 +2823,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "130_দানবীয়_দেবত্বেরই.md",
-  "painting": null,
+  "painting": "paintings/130.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2846,7 +2846,7 @@ window.STHIRCHITRO_POEMS = [
    "যেখানে হয়না দুরত্ব বিদায়।"
   ],
   "file": "131_কাঠগোলাপ_১.md",
-  "painting": "paintings/131.jpg",
+  "painting": "paintings/131.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2867,7 +2867,7 @@ window.STHIRCHITRO_POEMS = [
    "চিবুকে বাতাস লাগায়।"
   ],
   "file": "132_কাঠগোলাপ_২.md",
-  "painting": "paintings/132.jpg",
+  "painting": "paintings/132.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2884,7 +2884,7 @@ window.STHIRCHITRO_POEMS = [
    "চুতডমরুর চমকসঙ্গে।"
   ],
   "file": "133_কাঠগোলাপ_৩.md",
-  "painting": "paintings/133.jpg",
+  "painting": "paintings/133.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2903,7 +2903,7 @@ window.STHIRCHITRO_POEMS = [
    "ফিরে আসা নাপাক।"
   ],
   "file": "134_কাঠগোলাপ_৪.md",
-  "painting": "paintings/134.jpg",
+  "painting": "paintings/134.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2920,7 +2920,7 @@ window.STHIRCHITRO_POEMS = [
    "বিরহ বাসরে।"
   ],
   "file": "135_কাঠগোলাপ_৫.md",
-  "painting": "paintings/135.jpg",
+  "painting": "paintings/135.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2941,7 +2941,7 @@ window.STHIRCHITRO_POEMS = [
    "অন্ধকারে তারা ভাসে।"
   ],
   "file": "136_কাঠগোলাপ_৬.md",
-  "painting": "paintings/136.jpg",
+  "painting": "paintings/136.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2960,7 +2960,7 @@ window.STHIRCHITRO_POEMS = [
    "লেগে থাকে সারা গায়।"
   ],
   "file": "137_কাঠগোলাপ_৭.md",
-  "painting": "paintings/137.jpg",
+  "painting": "paintings/137.png",
   "volume": 2,
   "volumeName": "দ্বিতীয় খণ্ড — কাঠগোলাপ"
  },
@@ -2988,7 +2988,7 @@ window.STHIRCHITRO_POEMS = [
    "-সু"
   ],
   "file": "138_আমি_মুচরে_যাই.md",
-  "painting": null,
+  "painting": "paintings/138.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3015,7 +3015,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "139_কিছু_বলতে_চাই_প্রেম_ট্রেম_নয়.md",
-  "painting": null,
+  "painting": "paintings/139.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3041,7 +3041,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "140_শুধু_তোমার_থেকেই_শুনতে_মন_চায়.md",
-  "painting": null,
+  "painting": "paintings/140.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3074,7 +3074,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "141_কাল_একটা_হামিং_বার্ডের_মত.md",
-  "painting": null,
+  "painting": "paintings/141.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3096,7 +3096,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "142_ঝর্নাধারার_মেঘ_চেহারা.md",
-  "painting": null,
+  "painting": "paintings/142.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3122,7 +3122,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "143_মেঘ_বাতসে_তোমার_দেশে.md",
-  "painting": null,
+  "painting": "paintings/143.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3147,7 +3147,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "144_তোমাকে_দেখতে_গিয়ে.md",
-  "painting": null,
+  "painting": "paintings/144.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3167,7 +3167,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "145_তোমারেই_জলে.md",
-  "painting": null,
+  "painting": "paintings/145.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3193,7 +3193,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "146_খাচার_আত্মায়.md",
-  "painting": null,
+  "painting": "paintings/146.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3211,7 +3211,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "147_ফুল_পাঠাবো_ভেবেছিলাম.md",
-  "painting": null,
+  "painting": "paintings/147.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3230,7 +3230,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "148_দেবতারা_ঝাপিয়ে_পড়ে.md",
-  "painting": null,
+  "painting": "paintings/148.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3248,7 +3248,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "149_এত_কেন_ভালোবাসো.md",
-  "painting": null,
+  "painting": "paintings/149.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3266,7 +3266,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "150_নির্ভরতার_সময়_বাদে_আমি.md",
-  "painting": null,
+  "painting": "paintings/150.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3288,7 +3288,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "151_আত্মা_আটকে_আছে.md",
-  "painting": null,
+  "painting": "paintings/151.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3306,7 +3306,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "152_চাপিয়ে_গিয়ে_নিঃশেষ_হোয়ে_যাওয়া.md",
-  "painting": null,
+  "painting": "paintings/152.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3324,7 +3324,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "153_ভোরব্যালার.md",
-  "painting": null,
+  "painting": "paintings/153.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3342,7 +3342,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "154_তোমারি_দর্শনে_বাকি_পৃথিবীর.md",
-  "painting": null,
+  "painting": "paintings/154.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3360,7 +3360,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "155_তোমার_চোখেতে_চোখ.md",
-  "painting": null,
+  "painting": "paintings/155.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3378,7 +3378,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "156_অপরাজিতা_কন্ঠে_ধারনে.md",
-  "painting": null,
+  "painting": "paintings/156.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3395,7 +3395,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "157_তোমার_হৃদয়_পিন্ডের.md",
-  "painting": null,
+  "painting": "paintings/157.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3413,7 +3413,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "158_যে_বাতাসে_পাল_তুলে.md",
-  "painting": null,
+  "painting": "paintings/158.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3431,7 +3431,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "159_শুধু_একটা_পাখি.md",
-  "painting": null,
+  "painting": "paintings/159.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3450,7 +3450,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "160_দ্যাখা_শেষ_হয়না_কথাও.md",
-  "painting": null,
+  "painting": "paintings/160.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3467,7 +3467,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "161_মিশরীয়_সভ্যতার_থেকেও.md",
-  "painting": null,
+  "painting": "paintings/161.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3485,7 +3485,7 @@ window.STHIRCHITRO_POEMS = [
    "#আফ্রোদিতি"
   ],
   "file": "162_কিছুই_মুছে_যায়না.md",
-  "painting": null,
+  "painting": "paintings/162.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3502,7 +3502,7 @@ window.STHIRCHITRO_POEMS = [
    "#আফ্রোদিতি"
   ],
   "file": "163_বিরতিতে_মানুষ.md",
-  "painting": null,
+  "painting": "paintings/163.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3518,7 +3518,7 @@ window.STHIRCHITRO_POEMS = [
    "সু"
   ],
   "file": "164_যক্ষের_দুত_হয়ে_একজোরা_মেঘ.md",
-  "painting": null,
+  "painting": "paintings/164.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3534,7 +3534,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "165_তোমাকে_না_দ্যাখার_চেস্টার_মরুভূমি.md",
-  "painting": null,
+  "painting": "paintings/165.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3552,7 +3552,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "166_কাছে_যাওয়ার_আগে.md",
-  "painting": null,
+  "painting": "paintings/166.png",
   "volume": 3,
   "volumeName": "তৃতীয় খণ্ড — আফ্রোদিতি"
  },
@@ -3583,7 +3583,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "167_তোমায়_নিয়ে_লিখতে_পাড়বো_না.md",
-  "painting": null,
+  "painting": "paintings/167.png",
   "volume": 4,
   "volumeName": "চতুর্থ খণ্ড — মোসাদ্দেকের রানী"
  },
@@ -3601,7 +3601,7 @@ window.STHIRCHITRO_POEMS = [
    "-- সু"
   ],
   "file": "168_তোমায়_ছেরে_পালিয়ে_যাইনি.md",
-  "painting": null,
+  "painting": "paintings/168.png",
   "volume": 4,
   "volumeName": "চতুর্থ খণ্ড — মোসাদ্দেকের রানী"
  },
@@ -3620,7 +3620,7 @@ window.STHIRCHITRO_POEMS = [
    "#মোসাদ্দেকেররানী"
   ],
   "file": "169_মিথ্যের_ভাষা_আর_সত্যের_ভাষা.md",
-  "painting": null,
+  "painting": "paintings/169.png",
   "volume": 4,
   "volumeName": "চতুর্থ খণ্ড — মোসাদ্দেকের রানী"
  },
@@ -3643,7 +3643,7 @@ window.STHIRCHITRO_POEMS = [
    "#মোসাদ্দেকেররানী"
   ],
   "file": "170_সেই_পুরানো_চশমায়.md",
-  "painting": null,
+  "painting": "paintings/170.png",
   "volume": 4,
   "volumeName": "চতুর্থ খণ্ড — মোসাদ্দেকের রানী"
  },
@@ -3661,7 +3661,7 @@ window.STHIRCHITRO_POEMS = [
    "-- মোসাদ্দেকের স্মৃতি"
   ],
   "file": "171_মহাবিশ্বের_শেষ_প্রান্তে.md",
-  "painting": null,
+  "painting": "paintings/171.png",
   "volume": 4,
   "volumeName": "চতুর্থ খণ্ড — মোসাদ্দেকের রানী"
  },
@@ -3688,7 +3688,7 @@ window.STHIRCHITRO_POEMS = [
    "-- আমরা এখনো কিছুই চাইনা"
   ],
   "file": "172_তুমি_তো_চাওনি_কিছুই.md",
-  "painting": null,
+  "painting": "paintings/172.png",
   "volume": 4,
   "volumeName": "চতুর্থ খণ্ড — মোসাদ্দেকের রানী"
  },
@@ -3709,7 +3709,7 @@ window.STHIRCHITRO_POEMS = [
    "সাজা।"
   ],
   "file": "173_মোসাদ্দেকের_রানী.md",
-  "painting": null,
+  "painting": "paintings/173.png",
   "volume": 4,
   "volumeName": "চতুর্থ খণ্ড — মোসাদ্দেকের রানী"
  }

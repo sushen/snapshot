@@ -437,7 +437,7 @@ function lsSet(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
 /* ---------- paintings: real image files in paintings/ (NNN.jpg / .jpeg / .png / .webp) ---------- */
 var foundPaintings = {};  // id -> src that loaded
 var folderMiss = {};      // id -> true if no file found in paintings/
-var EXTS = ["jpg","jpeg","png","webp","JPG","JPEG","PNG","WEBP"];
+var EXTS = ["png","jpg","jpeg","webp","JPG","JPEG","PNG","WEBP"];
 
 function tryFolder(id, list, i, ok, fail){
   if (i >= list.length) return fail();
@@ -471,12 +471,7 @@ function pageEl(side, cls){ var d = document.createElement("div"); d.className =
 function coverPage(){
   var p = pageEl("right", "cover-holder");
   p.innerHTML = '<div class="cover" id="coverFace" title="বই খুলুন">' +
-    '<div class="spine-shade"></div>' +
-    '<div class="frame"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>' +
-    '<h1>স্থিরচিত্র</h1>' +
-    '<div class="cover-rule"></div>' +
-    '<div class="author">সুশেন বিশ্বাস (সু)</div>' +
-    '</div></div>';
+    '<img src="paintings/cover.png" alt="স্থিরচিত্র — সুশেন বিশ্বাস" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#101919"></div>';
   p.querySelector(".cover").addEventListener("click", function(){ go(1); });
   return p;
 }

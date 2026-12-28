@@ -391,6 +391,7 @@ const server = createServer(async (req, res) => {
       const open = paywall ? await unlockedVolumes(cookieOf(req)) : [1, 2, 3, 4]
       return json(res, { paywall, freePreview: FREE, unlocked: open, poems: loadPoems().filter(pm => canRead(pm, open)) })
     }
+    if (urlPath === '/paintings/cover.png') return sendFile(res, 'paintings/cover.png', req.method)
     if (urlPath === '/payment/bkash-qr.jpg') return sendFile(res, 'payment/bkash-qr.jpg', req.method)
     let m = urlPath.match(/^\/fonts\/([A-Za-z0-9._-]+\.(?:otf|ttf|woff2?))$/)
     if (m) return sendFile(res, 'fonts/' + m[1], req.method)

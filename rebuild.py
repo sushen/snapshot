@@ -46,7 +46,7 @@ MONTHS_BN = {
 MON_RE = "(" + "|".join(MONTHS_BN) + ")"
 WEEKDAYS = r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s*"
 NOTE_START = re.compile(r"^(SKIPPED|ADDENDUM|DATE FIXES)\b")
-IMAGE_EXTS = ["jpg", "jpeg", "png", "webp"]
+IMAGE_EXTS = ["png", "jpg", "jpeg", "webp"]
 
 # যেসব কবিতার নিজের তারিখের লাইনে তারিখ ছিল না, সংগ্রাহকের নোট থেকে পাওয়া তারিখ।
 DATE_FIXES = {
