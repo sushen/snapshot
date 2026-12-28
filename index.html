@@ -344,12 +344,76 @@ dialog.pay-dialog output:empty{display:none}
 .plate.locked .art svg{width:54px;color:var(--gold-ink);opacity:.55}
 body.mobile .pay-page{position:relative;inset:auto;padding:26px 18px 18px;min-height:60vh}
 @media print{#receipt,dialog.pay-dialog{display:none!important}}
+/* One full-size canvas behind both leaves. Only turning leaves need a clipped copy. */
+.mural-art{position:absolute;inset:0;overflow:hidden;border-radius:6px;background:#091a20;pointer-events:none}
+.mural-art img{width:100%;height:100%;object-fit:cover;display:block}
+.mural-art:after{content:"";position:absolute;inset:0;background:
+ linear-gradient(90deg,transparent 47%,#0002 49.5%,#100c0970 50%,#fff1ce12 50.2%,transparent 52%),
+ radial-gradient(ellipse 39% 72% at 75% 49%,#031016cc,#041117aa 55%,transparent 100%),
+ linear-gradient(90deg,transparent 42%,#03101944 61%,#03101955)}
+.book .page.mural{background:transparent;--muted:#ffe0ae;color:#fff5df;text-shadow:0 2px 5px #061016,0 0 14px #041013}
+.book .page.mural:after{display:none}
+.face .mural:before{content:"";position:absolute;inset:0 auto 0 0;width:200%;background:var(--image) center/cover}
+.face .mural-verse:before{left:-100%;background:linear-gradient(#031019aa,#031019aa),var(--image) center/cover}
+.mural .poem-page{background:none;padding:6% 7% 3% 12%}
+.mural .poem-body{padding:0 3% 0 0;scrollbar-color:#ffe0aeaa transparent}
+.mural .poem-text{font:400 calc(clamp(18px,var(--pw)*.044,28px)*var(--scale))/1.76 "Noto Serif Bengali",serif;text-align:left;overflow-wrap:anywhere}
+.mural .poem-text .ln{line-height:inherit}
+.mural .poem-text .sig{font:1.1em Galada,serif;text-align:left;padding:0}
+.mural h1{font:400 1.45em/1.45 Galada,serif;margin:0 0 .2em}
+.mural .verse-date{font-size:.76em;color:#ffdaa2;display:flex;align-items:center;gap:.7em}
+.mural .verse-date:before{content:"";width:2em;height:1px;background:currentColor}
+.mural .verse-heading{margin-bottom:1.05em}
+.mural .poem-meta{opacity:1}
+.mural ::selection{background:#763716;color:white}
+body.mobile .book:has(>.mural-art){display:grid;grid-template-columns:minmax(0,1fr);gap:0;transform-style:flat}
+body.mobile .mural-art{position:sticky;top:0;grid-area:1/1;height:100svh;align-self:start}
+body.mobile .mural-art img{object-position:35% center}
+body.mobile .mural-art:after{background:linear-gradient(transparent,#031019b5 22%,#00121ad6 84%,#031019b0)}
+body.mobile .book .mural-left{display:none}
+body.mobile .book .mural-verse{grid-area:1/1;min-width:0;overflow:visible;box-shadow:none!important}
+body.mobile .mural .poem-page{min-height:100svh;padding:16svh 7% 164px}
+body.mobile .mural .poem-body{justify-content:flex-end;flex:auto;padding:0}
+body.mobile .mural .poem-text{font-size:calc(clamp(18px,5.1vw,25px)*var(--scale))}
+body.mobile .mural .poem-foot{padding-top:1.3em}
+#views:not([hidden]){display:flex;gap:2px;margin-right:auto;border:1px solid #fff3;padding:2px;border-radius:18px}
+#views button{font:14px/1.5 var(--sans);padding:4px 14px;border-radius:16px;color:#fff6dd}
+#views button:hover{background:#ffffff1c}
+#views button[aria-pressed=true]{background:var(--gold);color:#102824}
+#views button:focus-visible{outline:2px solid white}
+.book:has(>.solo):before,.book:has(>.solo):after{display:none}
+.solo{width:100%;height:100%;position:relative}
+.solo-art{display:block;object-fit:contain}
+.solo-text{background:var(--paper);border-radius:6px;box-shadow:0 8px 24px var(--shadow)}
+.solo-text .poem-page{padding:4% 7% 2%;background:none}
+.solo-text .poem-text{font:calc(clamp(18px,var(--pw)*.044,28px)*var(--scale))/1.76 "Noto Serif Bengali",serif;text-align:left;max-width:26em;overflow-wrap:anywhere}
+.solo-text h1{font:400 1.45em/1.45 Galada,serif;margin:0 0 .2em}
+.solo-text .verse-heading{margin-bottom:1em}
+.solo-text .verse-date{font-size:.8em;color:var(--muted)}
+.solo-text .poem-text .ln.sig{text-align:left;font:1.1em Galada,serif}
+body.mobile header:has(#views:not([hidden])){position:sticky;top:0;row-gap:4px}
+body.mobile #views{order:3;margin:auto}
+body.mobile #views button{min-height:32px}
+body.mobile .solo-art{height:max(210px,calc(100svh - 210px))}
+body.mobile .solo-text{height:auto}
+body.mobile .solo-text .poem-page{padding:8% 6% 4%;min-height:calc(100svh - 210px)}
+body.mobile .solo-text .poem-text{font-size:calc(clamp(18px,5.1vw,25px)*var(--scale))}
+body.mobile .solo-text .poem-body{padding:0}
+@media(max-width:550px){
+ body.mobile .mural .poem-page{padding-bottom:204px}
+ body.mobile #views:not([hidden]){flex-basis:100%;border:0;padding:0;justify-content:center}
+}
 </style>
 </head>
 <body>
 <header>
   <button class="brand" id="brandBtn" title="সূচিপত্র"><svg viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 31Q6 18 20 3Q34 18 20 31ZM20 31Q4 31 2 12Q18 14 20 31Q36 31 38 12Q22 14 20 31Z"/></svg>স্থিরচিত্র</button>
   <div class="spacer"></div>
+  <div id="views" role="group" aria-label="দেখার ধরন" hidden>
+    <button data-view="both" aria-pressed="true">দুটোই</button>
+    <button data-view="art" aria-pressed="false">শুধু চিত্র</button>
+    <button data-view="text" aria-pressed="false">শুধু কবিতা</button>
+  </div>
   <div class="tools">
     <button id="tocBtn" title="সূচিপত্র">☰ <span class="lbl">সূচিপত্র</span></button>
     <span class="sep"></span>
@@ -428,6 +492,16 @@ var LOTUS = '<svg viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-w
 var FRAME_ICON = '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="8" width="52" height="44" rx="1"/><rect x="11" y="13" width="42" height="34"/><path d="M13 44l12-14 8 9 7-7 11 12"/><circle cx="41" cy="22" r="3.5"/></svg>';
 
 var state = { pos: 0, mobile: false, animating: false };
+var view = "both", views = document.getElementById("views");
+views.addEventListener("click", function(e){
+  var button = e.target.closest("button[data-view]");
+  if (!button || button.dataset.view === view) return;
+  view = button.dataset.view;
+  views.querySelectorAll("button").forEach(function(b){
+    b.setAttribute("aria-pressed", String(b === button));
+  });
+  render(0);
+});
 var book = document.getElementById("book");
 
 /* ---------- persistence (safe on file://) ---------- */
@@ -554,12 +628,55 @@ function poemPage(pm, pos){
 }
 
 /* pages for a position: returns [left, right] or [cover] */
-function pagesFor(pos){
+function muralPages(pm, pos){
+  var left = pageEl("left"), right = poemPage(pm, pos);
+  left.classList.add("mural", "mural-left");
+  right.classList.add("mural", "mural-verse");
+  var img = new Image();
+  img.alt = "চিত্র " + bn(pm.n) + " — " + pm.title;
+  img.src = pm.painting;
+  [left, right].forEach(function(pg){
+    pg.style.setProperty("--image", "url(" + JSON.stringify(img.src) + ")");
+  });
+  var art = document.createElement("div");
+  art.className = "mural-art";
+  art.appendChild(img);
+  left.appendChild(art);
+  addHeading(right, pm);
+  return [left, right];
+}
+function addHeading(right, pm){
+  right.querySelector(".poem-text").insertAdjacentHTML("afterbegin",
+    '<div class="verse-heading"><h1>' + esc(pm.title) + '</h1>' +
+    (pm.dateBn ? '<div class="verse-date">' + esc(pm.dateBn) + '</div>' : '') + '</div>');
+  right.querySelector(".poem-meta").textContent = "কবিতা " + bn(pm.n);
+  right.querySelector(".poem-body").tabIndex = 0;
+}
+function mountPages(pages){
+  var art = pages[0].querySelector(".mural-art");
+  if (art) book.appendChild(art);
+  pages.forEach(function(pg){ book.appendChild(pg); });
+}
+function pagesFor(pos, printing){
   if (pos <= 0) return [titlePage(), contentsPage()];
   var sp = SPREADS[pos];
   if (!sp || sp.type === "end") return [endLeft(), endRight()];
   if (sp.type === "volume") return [volumeBlank(), volumeTitlePage(sp, pos)];
   if (poemLocked(sp.pm)) return [lockedPaintingPage(sp.pm), lockedPoemPage(sp.pm, pos)];
+  if (!printing && view === "art" && sp.pm.painting){
+    var image = new Image();
+    image.className = "solo solo-art";
+    image.alt = "চিত্র " + bn(sp.pm.n) + " — " + sp.pm.title;
+    image.src = sp.pm.painting;
+    return [image];
+  }
+  if (!printing && view === "text"){
+    var page = poemPage(sp.pm, pos);
+    page.className = "solo solo-text";
+    addHeading(page, sp.pm);
+    return [page];
+  }
+  if (!printing && sp.pm.painting) return muralPages(sp.pm, pos);
   return [paintingPage(sp.pm), poemPage(sp.pm, pos)];
 }
 
@@ -589,7 +706,7 @@ function render(dir){
   var pos = state.pos;
   book.innerHTML = "";
   book.classList.remove("closed");
-  pagesFor(pos).forEach(function(pg){ book.appendChild(pg); });
+  mountPages(pagesFor(pos));
   if (state.mobile) book.querySelectorAll(".poem-body").forEach(function(b){ b.style.height = ""; });
   markScroll(book);
   updateChrome();
@@ -611,6 +728,7 @@ function updateChrome(){
   document.getElementById("progressBar").style.width = (state.pos / LAST * 100) + "%";
   var sp = SPREADS[state.pos] || {};
   var cur = sp.type === "poem" ? sp.pm.n : -1;
+  views.hidden = cur < 0 || poemLocked(sp.pm) || !sp.pm.painting;
   document.querySelectorAll("#tocList button[data-n]").forEach(function(b){ b.classList.toggle("active", +b.dataset.n === cur); });
   var hash = state.pos === 0 ? "cover" : state.pos === 1 ? "contents" : state.pos >= LAST ? "end" : sp.type === "volume" ? "volume-" + sp.vol.v : "poem-" + sp.pm.n;
   try { history.replaceState(null, "", "#" + hash); } catch(e){}
@@ -624,7 +742,7 @@ function go(pos, force){
   var dir = pos > state.pos ? 1 : -1;
   var from = state.pos;
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (state.mobile || reduce || Math.abs(pos - from) !== 1 || state.animating){
+  if (view !== "both" || state.mobile || reduce || Math.abs(pos - from) !== 1 || state.animating){
     state.pos = pos; render(dir); return;
   }
   state.animating = true;
@@ -658,7 +776,7 @@ function go(pos, force){
     book.classList.add("closed");
     book.appendChild(under[0]);
   } else {
-    under.forEach(function(u){ book.appendChild(u); });
+    mountPages(under);
   }
   var f1 = document.createElement("div"); f1.className = "face front";
   var f2 = document.createElement("div"); f2.className = "face back";
@@ -751,6 +869,7 @@ jumpInput.addEventListener("keydown", function(e){
 
 document.addEventListener("keydown", function(e){
   var tag = (e.target.tagName || "").toLowerCase();
+  if (views.contains(e.target) && e.key === " ") return;
   if (tag === "input" || tag === "textarea"){ if (e.key === "Escape"){ e.target.blur(); closeDrawer(); } return; }
   if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " "){ e.preventDefault(); next(); }
   else if (e.key === "ArrowLeft" || e.key === "PageUp"){ e.preventDefault(); prev(); }
@@ -809,7 +928,7 @@ function buildPrint(){
   var savedMobile = state.mobile;
   state.mobile = false;
   for (var i = 0; i < SPREADS.length; i++){
-    pagesFor(i).forEach(function(pg){ root.appendChild(pg); });
+    pagesFor(i, true).forEach(function(pg){ root.appendChild(pg); });
   }
   state.mobile = savedMobile;
   root.querySelectorAll(".page").forEach(function(p){ p.style.width = "148mm"; p.style.height = "209.5mm"; });
